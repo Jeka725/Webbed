@@ -1,3 +1,4 @@
+ScriptMessage("PATCH_SCRIPT_V2_MARKER_START");
 // Патч data.win: нейтрализует расширение GOG.gml.
 // Заменяет код каждой функции gog_* на заглушку return 0; / return "";
 // и очищает EXTN, чтобы раннер не пытался загрузить GOG.gml.dll (которой нет на Android).
