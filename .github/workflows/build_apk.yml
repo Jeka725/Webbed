@@ -162,3 +162,16 @@ jobs:
           name: Webbed_Android.apk
           path: build/Webbed_Android.apk
           if-no-files-found: error
+
+      # Публичная прямая ссылка на готовый APK (без входа в GitHub и без zip):
+      # https://github.com/Jeka725/Webbed/releases/download/webbed-latest/Webbed_Android.apk
+      - name: Опубликовать APK в Releases (постоянная ссылка)
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: webbed-latest
+          name: Webbed Android (последняя сборка)
+          body: |
+            Автосборка из GitHub Actions, коммит ${{ github.sha }} (run ${{ github.run_number }}).
+            Прямая ссылка: https://github.com/Jeka725/Webbed/releases/download/webbed-latest/Webbed_Android.apk
+          files: build/Webbed_Android.apk
+          fail_on_unmatched_files: true
