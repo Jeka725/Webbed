@@ -1,0 +1,9 @@
+data.win size: 88997584
+EXTN chunk at: 880
+GOG.gml.dll ASCII at: 63652864
+GOG.gml.dll UTF16 at: -1
+NULLed ASCII GOG.gml.dll filename
+Nulled 32 gog_* strings
+Wrote patched -> build/data.win.patched (88997584 bytes)
+verify GOG.gml.dll present: False
+verify gog_ present: False
