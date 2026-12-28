@@ -1,0 +1,111 @@
+name: Diagnose Webbed (эмулятор + logcat)
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/diagnose.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-run:
+    name: Собрать APK и запустить на эмуляторе
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+
+    steps:
+      - name: Клонировать репозиторий
+        uses: actions/checkout@v4
+
+      - name: Установить Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Найти Android build-tools
+        run: |
+          set -euo pipefail
+          SDK_ROOT="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-/usr/local/lib/android/sdk}}"
+          BT_DIR="$(ls -1 "$SDK_ROOT/build-tools" | sort -V | tail -1)"
+          echo "$SDK_ROOT/build-tools/$BT_DIR" >> "$GITHUB_PATH"
+          echo "build-tools: $BT_DIR"
+
+      - name: Скачать apktool и шаблон раннера
+        run: |
+          set -euo pipefail
+          mkdir -p tools templates build
+          curl -fsSL -o tools/apktool.jar \
+            "https://raw.githubusercontent.com/znm2500/GameMaker-Mobiler/main/Tools/apktool_3.0.3.jar"
+          curl -fsSL -o templates/2024.14.apk \
+            "https://raw.githubusercontent.com/znm2500/GameMaker-Mobiler/main/GMS2%20APK/2024.14.apk"
+          ls -la tools/apktool.jar templates/2024.14.apk
+
+      - name: Патч data.win (GOG.gml.dll + gog_*)
+        run: |
+          set -euo pipefail
+          python3 tools/patch_gog.py game_files/data.win build/data.win.patched
+
+      - name: Собрать APK
+        run: |
+          set -euo pipefail
+          java -jar tools/apktool.jar d -f -o build/proj templates/2024.14.apk
+          sed -i 's/android:label="[^"]*"/android:label="Webbed"/g' build/proj/AndroidManifest.xml || true
+          sed -i 's/^DisplayName=.*/DisplayName="Webbed"/' build/proj/assets/options.ini
+          mkdir -p build/proj/assets
+          cp build/data.win.patched build/proj/assets/game.droid
+          for f in game_files/*; do
+            b=$(basename "$f"); [ "$b" = "data.win" ] && continue
+            cp -r "$f" "build/proj/assets/$b"
+          done
+          java -jar tools/apktool.jar b -f --no-crunch -o build/unsigned.apk build/proj
+          zipalign -f -p 4 build/unsigned.apk build/aligned.apk
+          keytool -genkeypair -v -keystore build/dbg.jks -storetype JKS -keyalg RSA \
+            -keysize 2048 -validity 10000 -alias webbed -storepass android -keypass android \
+            -dname "CN=Webbed Debug, OU=Dev, O=Webbed, C=RU" >/dev/null
+          apksigner sign --ks build/dbg.jks --ks-key-alias webbed --ks-pass pass:android \
+            --key-pass pass:android --in build/aligned.apk --out build/Webbed_Android.apk
+          ls -la build/Webbed_Android.apk
+          unzip -l build/Webbed_Android.apk | grep -E "lib/|game.droid|options.ini" | head -20
+
+      - name: Включить KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' \
+            | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+          ls -la /dev/kvm
+
+      - name: Запустить на эмуляторе и снять logcat
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 30
+          target: default
+          arch: x86_64
+          force-avd-creation: false
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -no-snapshot
+          disable-animations: true
+          script: |
+            set -x
+            adb shell getprop ro.build.version.sdk
+            adb install -r build/Webbed_Android.apk || echo "INSTALL FAILED rc=$?"
+            adb logcat -c || true
+            adb shell am start -W -n com.company.game/com.company.game.RunnerActivity || true
+            sleep 30
+            echo "=== PID ==="
+            adb shell pidof com.company.game || echo "процесс не найден (упал)"
+            echo "=== LOGCAT (crash-related) ==="
+            adb logcat -d -v brief > build/logcat_full.txt || true
+            grep -i -E "yoyo|game.droid|data.win|CODE|AndroidRuntime|FATAL|libc |DEBUG|crash|Webbed|company.game" build/logcat_full.txt | tail -200 || true
+            echo "=== LOGCAT (последние 150 строк) ==="
+            tail -150 build/logcat_full.txt || true
+
+      - name: Сохранить лог в артефакт
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: webbed-logcat
+          path: build/logcat_full.txt
+          if-no-files-found: warn
