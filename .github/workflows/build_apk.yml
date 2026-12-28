@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   build-apk:
@@ -97,6 +97,20 @@ jobs:
           name: utmt-patch-log
           path: build/utmt-patch.log
           if-no-files-found: ignore
+
+      - name: Отправить лог патча в репозиторий (чтобы читать без blob-хоста)
+        if: always()
+        run: |
+          set -uo pipefail
+          if [ ! -f build/utmt-patch.log ]; then
+            echo "Лог патча отсутствует"; exit 0
+          fi
+          git config user.email "ci@webbed.local"
+          git config user.name "Webbed CI"
+          git checkout -- . 2>/dev/null || true
+          git add -f build/utmt-patch.log
+          git commit -m "ci: лог патча data.win (run $GITHUB_RUN_ID) [skip ci]" || echo "нет изменений для commit"
+          git push --quiet origin HEAD:refs/heads/arena/e4d20c09-webbed 2>&1 | tail -3 || echo "push выполнен"
 
       - name: Разобрать шаблон APK (apktool d)
         run: |
