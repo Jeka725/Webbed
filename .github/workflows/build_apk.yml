@@ -99,8 +99,6 @@ jobs:
           if-no-files-found: ignore
 
       - name: Разобрать шаблон APK (apktool d)
-
-      - name: Разобрать шаблон APK (apktool d)
         run: |
           java -jar tools/apktool.jar d -f -o build/apktool-project templates/2024.14.apk
 
