@@ -1,0 +1,611 @@
+=== run 52393810134 / 77fb4085b5915ec12fb8f1d0350140823d22f2d6 ===
+--- pidof ---
+adb: no devices/emulators found
+--- logcat (grep) ---
+E/PhoneInterfaceManager( 1052): [PhoneIntfMgr] setPreferredNetworkType: CommandException: com.android.internal.telephony.CommandException: MODE_NOT_SUPPORTED
+D/AndroidRuntime( 1389): Shutting down VM
+W/AppWidgetServiceImpl(  509): Failed to read state: java.io.FileNotFoundException: /data/system/users/0/appwidgets.xml: open failed: ENOENT (No such file or directory)
+E/ContextImpl( 1600): java.lang.IllegalAccessException: Tried to access visual service LayoutInflater from a non-visual Context:com.android.documentsui.DocumentsApplication@70efab0
+E/ViewConfiguration( 1600): java.lang.IllegalArgumentException: Tried to access UI constants from a non-visual Context:com.android.documentsui.DocumentsApplication@70efab0
+E/ContextImpl( 1600): java.lang.IllegalAccessException: Tried to access visual service WindowManager from a non-visual Context:com.android.documentsui.DocumentsApplication@70efab0
+E/ViewConfiguration( 1600): java.lang.IllegalArgumentException: Tried to access UI constants from a non-visual Context:com.android.documentsui.DocumentsApplication@70efab0
+E/ViewConfiguration( 1600): java.lang.IllegalArgumentException: Tried to access UI constants from a non-visual Context:com.android.documentsui.DocumentsApplication@70efab0
+E/ViewConfiguration( 1600): java.lang.IllegalArgumentException: Tried to access UI constants from a non-visual Context:com.android.documentsui.DocumentsApplication@70efab0
+W/BestClock(  509): java.time.DateTimeException: Missing NTP fix
+W/BestClock(  509): java.time.DateTimeException: Missing NTP fix
+E/ContextImpl(  928): java.lang.IllegalAccessException: Tried to access visual service WallpaperManager from a non-visual Context:android.app.Application@58a3e44
+D/StrictMode( 1671): 	at libcore.io.BlockGuardOs.mkdir(BlockGuardOs.java:235)
+D/StrictMode( 1671): 	at libcore.io.ForwardingOs.mkdir(ForwardingOs.java:156)
+D/StrictMode( 1671): 	at libcore.io.BlockGuardOs.chmod(BlockGuardOs.java:78)
+D/StrictMode( 1671): 	at libcore.io.ForwardingOs.chmod(ForwardingOs.java:85)
+W/BestClock(  509): java.time.DateTimeException: Missing NTP fix
+W/BestClock(  509): java.time.DateTimeException: Missing NTP fix
+W/UnsafeUtil(  928): platform method missing - proto runtime falling back to safer methods: java.lang.NoSuchMethodException: sun.misc.Unsafe.copyMemory [class java.lang.Object, long, class java.lang.Object, long, long]
+W/BestClock(  509): java.time.DateTimeException: Missing NTP fix
+W/BestClock(  509): java.time.DateTimeException: Missing NTP fix
+W/BestClock(  509): java.time.DateTimeException: Missing NTP fix
+W/BestClock(  509): java.time.DateTimeException: Missing NTP fix
+W/BestClock(  509): java.time.DateTimeException: Missing NTP fix
+W/UnsafeUtil(  953): platform method missing - proto runtime falling back to safer methods: java.lang.NoSuchMethodException: sun.misc.Unsafe.copyMemory [class java.lang.Object, long, class java.lang.Object, long, long]
+W/BestClock(  509): java.time.DateTimeException: Missing NTP fix
+W/BestClock(  509): java.time.DateTimeException: Missing NTP fix
+W/BestClock(  509): java.time.DateTimeException: Missing NTP fix
+W/BestClock(  509): java.time.DateTimeException: Missing NTP fix
+W/BestClock(  509): java.time.DateTimeException: Missing NTP fix
+W/BestClock(  509): java.time.DateTimeException: Missing NTP fix
+W/BestClock(  509): java.time.DateTimeException: Missing NTP fix
+W/BestClock(  509): java.time.DateTimeException: Missing NTP fix
+W/BestClock(  509): java.time.DateTimeException: Missing NTP fix
+W/BestClock(  509): java.time.DateTimeException: Missing NTP fix
+W/BestClock(  509): java.time.DateTimeException: Missing NTP fix
+W/BestClock(  509): java.time.DateTimeException: Missing NTP fix
+W/BestClock(  509): java.time.DateTimeException: Missing NTP fix
+W/BestClock(  509): java.time.DateTimeException: Missing NTP fix
+W/BestClock(  509): java.time.DateTimeException: Missing NTP fix
+W/BestClock(  509): java.time.DateTimeException: Missing NTP fix
+D/StrictMode( 1671): 	at libcore.io.BlockGuardOs.access(BlockGuardOs.java:71)
+D/StrictMode( 1671): 	at libcore.io.ForwardingOs.access(ForwardingOs.java:72)
+D/StrictMode( 1671): 	at libcore.io.BlockGuardOs.access(BlockGuardOs.java:71)
+D/StrictMode( 1671): 	at libcore.io.ForwardingOs.access(ForwardingOs.java:72)
+D/StrictMode( 1671): 	at libcore.io.BlockGuardOs.access(BlockGuardOs.java:71)
+D/StrictMode( 1671): 	at libcore.io.ForwardingOs.access(ForwardingOs.java:72)
+D/StrictMode( 1671): 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:249)
+D/StrictMode( 1671): 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+D/StrictMode( 1671): 	at libcore.io.IoBridge.open(IoBridge.java:478)
+D/StrictMode( 1671): 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:252)
+D/StrictMode( 1671): 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+D/StrictMode( 1671): 	at libcore.io.IoBridge.open(IoBridge.java:478)
+D/StrictMode( 1671): 	at libcore.io.BlockGuardOs.fstat(BlockGuardOs.java:174)
+D/StrictMode( 1671): 	at libcore.io.ForwardingOs.fstat(ForwardingOs.java:106)
+D/StrictMode( 1671): 	at libcore.io.IoBridge.open(IoBridge.java:481)
+D/StrictMode( 1671): 	at libcore.io.BlockGuardOs.write(BlockGuardOs.java:417)
+D/StrictMode( 1671): 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+D/StrictMode( 1671): 	at libcore.io.IoBridge.write(IoBridge.java:535)
+D/StrictMode( 1671): 	at libcore.io.BlockGuardOs.chmod(BlockGuardOs.java:78)
+D/StrictMode( 1671): 	at libcore.io.ForwardingOs.chmod(ForwardingOs.java:85)
+D/StrictMode( 1671): 	at libcore.io.BlockGuardOs.stat(BlockGuardOs.java:389)
+D/StrictMode( 1671): 	at libcore.io.ForwardingOs.stat(ForwardingOs.java:221)
+W/UnsafeUtil(  509): platform method missing - proto runtime falling back to safer methods: java.lang.NoSuchMethodException: sun.misc.Unsafe.copyMemory [class java.lang.Object, long, class java.lang.Object, long, long]
+W/LastMileLogger(  509): Failed to open free_buffer pseudo-file: /sys/kernel/debug/tracing/instances/wifi/free_buffer: open failed: ENOENT (No such file or directory)
+E/ConnectivityService(  509): Exception adding interface: java.lang.IllegalStateException: android.os.ServiceSpecificException: Machine is not on the network (code 64)
+E/ConnectivityService(  509): Exception in networkAddRouteParcel for non-gateway: android.os.ServiceSpecificException: Machine is not on the network (code 64)
+E/ConnectivityService(  509): Exception in networkAddRouteParcel for gateway: android.os.ServiceSpecificException: Machine is not on the network (code 64)
+E/BackupHelper(  728): java.io.FileNotFoundException: /data/user_de/0/com.android.permissioncontroller/files/delayed_restore_permissions.xml: open failed: ENOENT (No such file or directory)
+E/BackupHelper(  728): 	at libcore.io.IoBridge.open(IoBridge.java:492)
+E/BackupHelper(  728): Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+E/BackupHelper(  728): 	at libcore.io.Linux.open(Native Method)
+E/BackupHelper(  728): 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+E/BackupHelper(  728): 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:254)
+E/BackupHelper(  728): 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+E/BackupHelper(  728): 	at libcore.io.IoBridge.open(IoBridge.java:478)
+I/MediaProvider( 1409): Invalidating LocalCallingIdentity cache for package com.company.game. Reason: package android.intent.action.PACKAGE_ADDED
+D/AvrcpMediaPlayerList(  704): Name of package changed: com.company.game
+W/BroadcastQueue(  509): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.company.game flg=0x4000010 (has extras) } to com.android.packageinstaller/.PackageInstalledReceiver
+W/BroadcastQueue(  509): Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:com.company.game flg=0x4000010 (has extras) } to com.android.gallery3d/.app.PackagesMonitor
+E/WifiVendorHal(  509): stopRssiMonitoring(l.2100) failed {.code = ERROR_NOT_AVAILABLE, .description = }
+W/ModernMediaScanner( 1409): Failed to visit /system/media: java.nio.file.NoSuchFileException: /system/media
+W/ModernMediaScanner( 1409): Failed to visit /oem/media: java.nio.file.NoSuchFileException: /oem/media
+I/ActivityTaskManager(  509): START u0 {flg=0x10000000 cmp=com.company.game/.RunnerActivity} from uid 2000
+I/ActivityManager(  509): Start proc 2060:com.company.game/u0a130 for pre-top-activity {com.company.game/com.company.game.RunnerActivity}
+W/LastMileLogger(  509): Failed to stop event tracing: /sys/kernel/debug/tracing/instances/wifi/tracing_on: open failed: ENOENT (No such file or directory)
+I/yoyo    ( 2060): onCreate
+I/yoyo    ( 2060): Found attributes1:{(0,0)(fillxfill) ty=APPLICATION wanim=0x10302fe
+I/yoyo    ( 2060):   fl=LAYOUT_IN_SCREEN FULLSCREEN LAYOUT_INSET_DECOR SPLIT_TOUCH DRAWS_SYSTEM_BAR_BACKGROUNDS
+I/yoyo    ( 2060):   pfl=FORCE_DRAW_STATUS_BAR_BACKGROUND FIT_INSETS_CONTROLLED
+I/yoyo    ( 2060):   fitSides=}
+I/yoyo    ( 2060): #######!!!!!!! Checking for runner - found assets 
+I/yoyo    ( 2060): ###@@@@!!!~~~~###### versionName - 1.0.0
+I/yoyo    ( 2060): ###@@@@!!!~~~~###### default orientation - 1
+I/yoyo    ( 2060): #####!!!! package name is com.company.game
+I/yoyo    ( 2060): Loading INI from manifest file
+I/yoyo    ( 2060): INI loaded from AndroidManifest.xml
+I/yoyo    ( 2060): @@@@@@@ Build.Display = sdk_phone_x86_64-userdebug 11 RSR1.210722.013.A2 10067904 test-keys BRAND=Android DEVICE=generic_x86_64 MANUFACTURER=unknown MODEL=Android SDK built for x86_64 PRODUCT=sdk_phone_x86_64
+I/yoyo    ( 2060): @@@@@@@ XPeriaPlay=false manufacturer=false model=false
+I/yoyo    ( 2060): Attempting to call extension function with no extensions loaded checkLicensing on class GooglePlayLicensingAsExt
+I/yoyo    ( 2060): !!!!!!! Checking if APK Expansion file required...
+I/yoyo    ( 2060):  + + + + setupView + + + +
+I/yoyo    ( 2060): #####!!!! package name is com.company.game
+I/yoyo    ( 2060): Loading INI from manifest file
+I/yoyo    ( 2060): INI loaded from AndroidManifest.xml
+I/yoyo    ( 2060): RestrictOrientation setting from YYPrefs
+I/yoyo    ( 2060): RestrictOrientation("true", "false"true"false")
+I/m.android.phon( 1052): JIT allocated 75KB for compiled code of boolean com.android.internal.telephony.ITelephony$Stub.onTransact(int, android.os.Parcel, android.os.Parcel, int)
+V/WindowManager(  509): Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{cf36b84 u0 Splash Screen com.company.game}, surfaceController Surface(name=Splash Screen com.company.game)/@0xdcc2faa
+I/yoyo    ( 2060): Trying GL2 config...
+I/yoyo    ( 2060): Importing GL
+V/WindowManager(  509): Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{cf36b84 u0 Splash Screen com.company.game}, surfaceController Surface(name=Splash Screen com.company.game)/@0xdcc2faa
+I/yoyo    ( 2060): ... attemping to import GL2
+I/yoyo    ( 2060): Finished importing GL
+I/yoyo    ( 2060): Using OpenGL ES 2 renderer
+I/yoyo    ( 2060): DemoGLSurfaceView: CREATED
+I/yoyo    ( 2060): Registering receiver to receive bluetooth device connection messages
+I/yoyo    ( 2060): !!!!!!! Using frame count timing if possible...
+I/yoyo    ( 2060): [Display Frame Rate] Selected DisplayMode: 1
+I/yoyo    ( 2060): [Display Frame Rate] Maximum reported refresh rate: 60
+I/yoyo    ( 2060): onStart
+I/yoyo    ( 2060): onResume
+I/yoyo    ( 2060): onResume ignored due to not being paused
+I/yoyo    ( 2060): Failed to find display cutout
+V/WindowManager(  509): Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{cf36b84 u0 Splash Screen com.company.game}, surfaceController Surface(name=Splash Screen com.company.game)/@0xdcc2faa
+V/WindowManager(  509): Orientation start waiting for draw, mDrawState=DRAW_PENDING in Window{31b6198 u0 com.company.game/com.company.game.RunnerActivity}, surfaceController Surface(name=com.company.game/com.company.game.RunnerActivity)/@0xc8bb162
+I/yoyo    ( 2060): calculated orientation - 2 from rotation 1
+I/yoyo    ( 2060): Failed to find display cutout
+I/yoyo    ( 2060): chooseConfig
+I/yoyo    ( 2060): OpenGL ES Extensions : GL_EXT_debug_marker GL_EXT_robustness GL_OES_EGL_sync GL_OES_EGL_image GL_OES_EGL_image_external GL_OES_depth24 GL_OES_depth32 GL_OES_element_index_uint GL_OES_texture_float GL_OES_texture_float_linear GL_OES_compressed_paletted_texture GL_OES_compressed_ETC1_RGB8_texture GL_OES_depth_texture GL_OES_texture_half_float GL_OES_texture_half_float_linear GL_OES_packed_depth_stencil GL_OES_vertex_half_float GL_OES_standard_derivatives GL_OES_texture_npot GL_OES_rgb8_rgba8 GL_EXT_color_buffer_float GL_EXT_color_buffer_half_float GL_EXT_texture_format_BGRA8888 GL_APPLE_texture_format_BGRA8888 ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+I/yoyo    ( 2060): Device supports 32bit display formats
+I/yoyo    ( 2060): Device supports ASTC texture compression using GL_KHR_texture_compression_astc_ldr extension
+I/yoyo    ( 2060): 16 bit colour depth forced
+I/yoyo    ( 2060): Trying EGL config : EGLConfig 7: rgba=5650 depth=24 stencil=8 EGL_ALPHA_MASK_SIZE=0 EGL_BUFFER_SIZE=16 EGL_COLOR_BUFFER_TYPE=12430 EGL_CONFIG_CAVEAT=0x3038 EGL_LEVEL=0 EGL_LUMINANCE_SIZE=0 EGL_MAX_PBUFFER_WIDTH=4096 EGL_MAX_PBUFFER_HEIGHT=4096 EGL_MAX_PBUFFER_PIXELS=16777216 EGL_MAX_PBUFFER_HEIGHT=4096 EGL_MAX_PBUFFER_HEIGHT=4096 EGL_NATIVE_RENDERABLE=0 EGL_NATIVE_VISUAL_TYPE=0 EGL_RENDERABLE_TYPE=69 EGL_SAMPLE_BUFFERS=0 EGL_SAMPLES=0 EGL_SURFACE_TYPE=1029 EGL_TRANSPARENT_TYPE=12344 EGL_TRANSPARENT_RED_VALUE=0 EGL_TRANSPARENT_GREEN_VALUE=0 EGL_TRANSPARENT_BLUE_VALUE=0
+I/yoyo    ( 2060): Selected EGL config working
+I/yoyo    ( 2060): Renderer instance is gl2.0, framebuffer object is: 0
+I/yoyo    ( 2060): APK File Path :: /data/app/~~kJ7uRUskK1tdD_vNqqMA3g==/com.company.game-z2XNBq0aA2rD2hv4iqS2kg==/base.apk
+I/yoyo    ( 2060): Failed to find display cutout
+I/yoyo    ( 2060): OpenGL ES-2.0 is supported: 196608
+I/yoyo    ( 2060): Failed to find display cutout
+I/yoyo    ( 2060): Failed to find display cutout
+I/yoyo    ( 2060): @@@@@@@@@@@@  isTablet - 0
+I/yoyo    ( 2060): @@@@@@@@@@@@  temporary directory - /data/user/0/com.company.game/cache
+I/yoyo    ( 2060): @@@@@@@@@@@@  lanaguage - en
+I/yoyo    ( 2060): @@@@@@@@@@@@  dpiX - 160
+I/yoyo    ( 2060): @@@@@@@@@@@@  dpiY - 160
+I/yoyo    ( 2060): @@@@@@@@@@@@  os-version - 30(11)
+I/yoyo    ( 2060): @@@@@@@@@@@@  region - US
+I/yoyo    ( 2060): onSurfaceChanged :: width=640 height=320
+I/yoyo    ( 2060): State->Splash
+D/ArtManagerInternalImpl(  509): /data/misc/iorapd/com.company.game/1000000/com.company.game.RunnerActivity/compiled_traces/compiled_trace.pb doesn't exist
+I/ActivityTaskManager(  509): Displayed com.company.game/.RunnerActivity: +1s52ms
+I/WindowManager(  509): Screen frozen for +779ms due to Window{31b6198 u0 com.company.game/com.company.game.RunnerActivity}
+I/yoyo    ( 2060): onWindowFocusChanged(true|false)
+I/yoyo    ( 2060): State->Splash    time: 1798495051754
+I/yoyo    ( 2060): State->Splash endTime: 1798495051754
+I/yoyo    ( 2060): State->InitRunner
+E/ReportEncoder(  509): No watchlist hash
+D/yoyo    ( 2060): doSetup called - /data/app/~~kJ7uRUskK1tdD_vNqqMA3g==/com.company.game-z2XNBq0aA2rD2hv4iqS2kg==/base.apk
+I/yoyo    ( 2060): RestrictOrientation setting from YYPrefs
+I/yoyo    ( 2060): RestrictOrientation("true", "false"true"false")
+I/yoyo    ( 2060): Sleepmargin: 4
+I/yoyo    ( 2060): Loading APK /data/app/~~kJ7uRUskK1tdD_vNqqMA3g==/com.company.game-z2XNBq0aA2rD2hv4iqS2kg==/base.apk
+I/yoyo    ( 2060): Just before strdup
+I/yoyo    ( 2060): CommandLine: -game game.droid
+I/yoyo    ( 2060): MemoryManager allocated: 50841
+I/yoyo    ( 2060): ***************************************
+I/yoyo    ( 2060):  *     GameMaker v1.0.0.32908    *
+I/yoyo    ( 2060): ***************************************
+I/yoyo    ( 2060): android.software.leanback = 0
+I/yoyo    ( 2060): Finished Init
+I/yoyo    ( 2060): Failed to find asset:game.yydebug
+D/ModelWriter(  928): java.lang.Exception
+W/ModernMediaScanner( 1409): Failed to apply ContentProviderOperation(type=insert uri=content://media/internal/file values={instance_id=null, compilation=null, disc_number=null, duration=12800, is_ringtone=1, album_artist=null, resolution=null, orientation=null, artist=<unknown>, author=null, height=null, is_drm=0, is_audiobook=0, date_modified=1683213431, writer=null, composer=null, datetaken=null, mime_type=audio/ogg, is_notification=0, bitrate=112000, cd_track_number=null, xmp=[], year=null, _data=/product/media/audio/ringtones/UrsaMinor.ogg, _size=185005, album=ringtones, genre=null, is_alarm=0, title=UrsaMinor, width=null, is_music=0, document_id=null, is_podcast=0, capture_framerate=null, num_tracks=1, original_document_id=null, media_type=2} exceptionAllowed)
+W/ModernMediaScanner( 1409): android.database.sqlite.SQLiteConstraintException: UNIQUE constraint failed: files._data (code 2067 SQLITE_CONSTRAINT_UNIQUE)
+I/yoyo    ( 2060): Reading File assets/game.droid took 624 ms
+I/yoyo    ( 2060): Failed to find asset:gamecontrollerdb.txt
+D/ProfileInstaller( 2060): Installing profile for com.company.game
+I/iorapd  (  423): Perfetto TraceBuffer saved to file: /data/misc/iorapd/com.company.game/1000000/com.company.game.RunnerActivity/raw_traces/1798495057074960771.perfetto_trace.pb
+D/ModelWriter(  928): java.lang.Exception
+W/        (    0): ? snd_soc_of_put_dai_link_codecs.cfi_jt+0x10/0x10
+W/Code    (    0): 68 31 c0 48 89 84 24 80 00 00 00 48 8b 7c 24 78 4c 89 64 24 40 48 89 6c 24 10 31 d2 48 89 f8 66 2e 0f 1f 84 00 00 00 00 00 90 <0f> b6 08 84 c9 74 19 80 f9 25 74 14 48 83 c0 01 48 83 c2 ff eb ea
+I/        (    0): [    446]  1046   446  2702251      562   352256      838         -1000 mediaswcodec
+I/        (    0): [   2060] 10130  2060  3878964   362210  6184960   284067             0 om.company.game
+W/        (    0): ? snd_soc_of_put_dai_link_codecs.cfi_jt+0x10/0x10
+W/Code    (    0): Bad RIP value.
+I/        (    0): [    446]  1046   446  2702251      562   352256      838         -1000 mediaswcodec
+I/        (    0): [   2060] 10130  2060  3908832   382569  6422528   293100             0 om.company.game
+I/oom-kill(    0): constraint=CONSTRAINT_NONE,nodemask=(null),cpuset=/,mems_allowed=0,global_oom,task_memcg=/,task=om.company.game,pid=2060,uid=10130
+E/        (    0): Out of memory: Killed process 2060 (om.company.game) total-vm:15635328kB, anon-rss:1530116kB, file-rss:0kB, shmem-rss:160kB, UID:10130 pgtables:6272kB oom_score_adj:0
+I/oom_reaper(    0): reaped process 2060 (om.company.game), now anon-rss:0kB, file-rss:0kB, shmem-rss:4kB
+W/InputDispatcher(  509): channel '31b6198 com.company.game/com.company.game.RunnerActivity (server)' ~ Consumer closed input channel or an error occurred.  events=0x9
+E/InputDispatcher(  509): channel '31b6198 com.company.game/com.company.game.RunnerActivity (server)' ~ Channel is unrecoverably broken and will be disposed!
+I/WindowManager(  509): WIN DEATH: Window{31b6198 u0 com.company.game/com.company.game.RunnerActivity}
+W/InputDispatcher(  509): Attempted to unregister already unregistered input channel '31b6198 com.company.game/com.company.game.RunnerActivity (server)'
+W/ActivityManager(  509): Scheduling restart of crashed service com.android.dialer/com.android.voicemail.impl.scheduling.TaskSchedulerJobService in 1000ms for connection
+I/ActivityManager(  509): Process com.company.game (pid 2060) has died: fg  TOP 
+W/ActivityTaskManager(  509): Force removing ActivityRecord{597c6af u0 com.company.game/.RunnerActivity t9}: app died, no saved state
+W/MediaProvider( 1409): java.io.IOException: Failed to update quota type for /storage/emulated/0/Android
+W/MediaProvider( 1409): java.io.IOException: Failed to update quota type for /storage/emulated/0/Android/media
+W/ModernMediaScanner( 1409): Failed to visit /system/media: java.nio.file.NoSuchFileException: /system/media
+W/ModernMediaScanner( 1409): Failed to visit /oem/media: java.nio.file.NoSuchFileException: /oem/media
+W/ModernMediaScanner( 1409): Failed to visit /system/media: java.nio.file.NoSuchFileException: /system/media
+W/ModernMediaScanner( 1409): Failed to visit /oem/media: java.nio.file.NoSuchFileException: /oem/media
+E/WifiHealthMonitor(  509):  Hit PackageManager exception
+E/WifiHealthMonitor(  509): android.content.pm.PackageManager$NameNotFoundException: com.google.android.wifi
+--- logcat (tail 400) ---
+W/        (    0): do_async_page_fault+0x81/0xa0
+W/        (    0): async_page_fault+0x2f/0x40
+W/RIP     (    0): 0033:0x713c068e2705
+W/Code    (    0): Bad RIP value.
+W/RSP     (    0): 002b:0000713976563b70 EFLAGS: 00010246
+W/RAX     (    0): 000000000000006e RBX: 00000000007a099a RCX: 0000000000000000
+W/RDX     (    0): 0000000000000001 RSI: 0000000000000089 RDI: 0000713a76667f40
+W/RBP     (    0): 0000713976563c30 R08: 0000000000000000 R09: 0000713affffffff
+W/        (    0): R10: 0000713976563af0 R11: 0000000000000246 R12: 0000713a66674c00
+W/        (    0): R13: 000663b8c33c5907 R14: 0000713976563c30 R15: 0000713a76667f68
+W/Mem-Info(    0):  
+W/active_anon(    0): 299131 inactive_anon:99714 isolated_anon:0
+W/active_file(    0): 56 inactive_file:147 isolated_file:0
+W/unevictable(    0): 2983 dirty:0 writeback:0 unstable:0
+W/slab_reclaimable(    0): 7600 slab_unreclaimable:15708
+W/mapped  (    0): 2877 shmem:206 pagetables:8856 bounce:0
+W/free    (    0): 6645 free_pcp:410 free_cma:0
+W/        (    0): Node 0 active_anon:1196776kB inactive_anon:398856kB active_file:356kB inactive_file:752kB unevictable:11932kB isolated(anon):0kB isolated(file):0kB mapped:11424kB dirty:0kB writeback:0kB shmem:824kB writeback_tmp:0kB unstable:0kB all_unreclaimable? no
+W/DMA free(    0): 7864kB min:44kB low:72kB high:84kB active_anon:5664kB inactive_anon:1392kB active_file:8kB inactive_file:0kB unevictable:0kB writepending:0kB present:15992kB managed:15908kB mlocked:0kB kernel_stack:16kB pagetables:72kB bounce:0kB free_pcp:0kB local_pcp:0kB free_cma:0kB
+W/lowmem_reserve[](    0): 0 1959 1959 1959
+W/DMA32 free(    0): 17884kB min:23644kB low:27996kB high:30008kB active_anon:1191712kB inactive_anon:397136kB active_file:0kB inactive_file:1092kB unevictable:11932kB writepending:0kB present:2080600kB managed:2012692kB mlocked:11932kB kernel_stack:14640kB pagetables:34600kB bounce:0kB free_pcp:1388kB local_pcp:0kB free_cma:0kB
+W/lowmem_reserve[](    0): 0 0 0 0
+W/DMA     (    0): 9*4kB (UME) 8*8kB (U) 6*16kB (U) 4*32kB (UME) 4*64kB (UME) 3*128kB (UME) 3*256kB (UME) 2*512kB (UE) 1*1024kB (E) 2*2048kB (UE) 0*4096kB = 7876kB
+W/DMA32   (    0): 58*4kB (MH) 64*8kB (UH) 57*16kB (UMEH) 248*32kB (UH) 148*64kB (UEH) 0*128kB 0*256kB 0*512kB 0*1024kB 0*2048kB 0*4096kB = 19064kB
+W/        (    0): 3463 total pagecache pages
+W/        (    0): 198 pages in swap cache
+W/        (    0): Swap cache stats: add 435158, delete 435214, find 471/43058
+W/        (    0): Free swap  = 0kB
+W/        (    0): Total swap = 1521444kB
+W/        (    0): 524148 pages RAM
+W/        (    0): 0 pages HighMem/MovableOnly
+W/        (    0): 16998 pages reserved
+W/        (    0): 0 pages cma reserved
+I/        (    0): Tasks state (memory values in pages):
+I/        (    0): [  pid  ]   uid  tgid total_vm      rss pgtables_bytes swapents oom_score_adj name
+I/        (    0): [    131]     0   131  2690274      285   208896      361         -1000 init
+I/        (    0): [    133]     0   133  2690300      297   233472      412         -1000 ueventd
+I/        (    0): [    156]  1036   156  2691058      678   245760     1265         -1000 logd
+I/        (    0): [    157]  1069   157  2689126      885   155648        0         -1000 lmkd
+I/        (    0): [    158]  1000   158  2689871      691   217088      209         -1000 servicemanager
+I/        (    0): [    160]  1000   160  2690312      549   233472      318         -1000 hwservicemanage
+I/        (    0): [    165]  2000   165  2688766      434   180224      147         -1000 sh
+I/        (    0): [    168]     0   168  2689149      342    98304      133         -1000 qemu-props
+I/        (    0): [    169]     0   169  2692330      632   258048      456         -1000 Binder:169_2
+I/        (    0): [    177]  1000   177  2690595      543   212992      255         -1000 keymaster@4.1-s
+I/        (    0): [    202]  1000   202  2690597      598   225280      237         -1000 suspend@1.0-ser
+I/        (    0): [    203]  1000   203  2689927      531   196608      191         -1000 atrace@1.0-serv
+I/        (    0): [    214]     0   214  2691514      207   233472      287         -1000 apexd
+I/        (    0): [    268]     0   268  2689052      334    94208      131         -1000 createns
+I/        (    0): [    273]  1058   273  2688846      390   131072      118         -1000 tombstoned
+I/        (    0): [    278]  1066   278  2691273      189   237568      262         -1000 Binder:278_2
+I/        (    0): [    279]     0   279  2695745      561   282624      489         -1000 Binder:279_3
+I/        (    0): [    283]     0   283  3372525     2508   991232     7033         -1000 main
+I/        (    0): [    284]     0   284   458373       44   765952     7032         -1000 main
+I/        (    0): [    285]     0   285  2688910      521   221184      222         -1000 iptables-restor
+I/        (    0): [    286]     0   286  2688910      508   217088      224         -1000 ip6tables-resto
+I/        (    0): [    288]  1000   288  2689606      647   192512      172         -1000 allocator@1.0-s
+I/        (    0): [    289]  1041   289  2693023      492   253952      422         -1000 audio.service.r
+I/        (    0): [    290]  1000   290  2689921      525   192512      193         -1000 authsecret@1.0-
+I/        (    0): [    291]  1002   291  2691157      202   225280      237         -1000 bluetooth@1.1-s
+I/        (    0): [    292]  1047   292    10434       36   139264      488         -1000 provider@2.4-se
+I/        (    0): [    293]  1000   293  2692459      572   245760      485         -1000 provider@2.6-se
+I/        (    0): [    294]  1013   294     5005       33    73728      193         -1000 cas@1.2-service
+I/        (    0): [    295]  1080   295  2689980      531   200704      202         -1000 contexthub@1.1-
+I/        (    0): [    296]  1013   296     5462       37    73728      213         -1000 drm@1.0-service
+I/        (    0): [    297]  1013   297  2691536      546   217088      287         -1000 drm@1.3-service
+I/        (    0): [    298]  1013   298     6361       30    81920      250         -1000 drm@1.3-service
+I/        (    0): [    299]  1000   299  2690299      435   200704      212         -1000 gatekeeper@1.0-
+I/        (    0): [    300]  1000   300  2693180      595   245760     1373         -1000 allocator@3.0-s
+I/        (    0): [    301]  1000   301  2698336       72   327680     3601         -1000 composer@2.3-se
+I/        (    0): [    302]  1000   302  2690091      533   200704      214         -1000 health@2.1-serv
+I/        (    0): [    303]  1000   303  2692846      484   233472      369         -1000 neuralnetworks@
+I/        (    0): [    304]  1000   304  2692846      499   229376      369         -1000 neuralnetworks@
+I/        (    0): [    305]  1000   305  2692846      490   233472      369         -1000 neuralnetworks@
+I/        (    0): [    306]  1000   306  2692846      511   233472      368         -1000 neuralnetworks@
+I/        (    0): [    307]  1000   307  2692846      482   233472      371         -1000 neuralnetworks@
+I/        (    0): [    308]  1000   308  2689954      555   196608      195         -1000 stats@1.0-servi
+I/        (    0): [    309]  1000   309  2691330      128   221184      233         -1000 sensors@2.1-ser
+I/        (    0): [    310]  1000   310  2689979      533   200704      202         -1000 thermal@2.0-ser
+I/        (    0): [    311]  1000   311  2690212      558   196608      197         -1000 usb@1.0-service
+I/        (    0): [    312]  1010   312  2691259      392   204800      244         -1000 wifi@1.0-servic
+I/        (    0): [    313]  9999   313  2690844      442   176128      277         -1000 android.hardwar
+I/        (    0): [    315]  9999   315  2689827      535   151552      190         -1000 android.hardwar
+I/        (    0): [    317]  9999   317  2689827      500   155648      195         -1000 android.hardwar
+I/        (    0): [    318]  1000   318  2689796      523   155648      193         -1000 android.hardwar
+I/        (    0): [    319]  1000   319  2689837      620   151552      148         -1000 android.hardwar
+I/        (    0): [    321]  1041   321  2695443      567   262144      673         -1000 audioserver
+I/        (    0): [    322]  1076   322  2691064      616   180224      284         -1000 credstore
+I/        (    0): [    323]  1072   323  2690667      511   192512      305         -1000 Binder:323_2
+I/        (    0): [    325]  1000   325  2704447      179   421888     4072         -1000 surfaceflinger
+I/        (    0): [    347]  1036   347  2689135      412   176128      124         -1000 logcat
+I/        (    0): [    359]  1041   359  2699961      384   356352     1035         -1000 audioserver
+I/        (    0): [    395]  2000   395  2694741      236   233472      699         -1000 adbd
+I/        (    0): [    412]  1020   412  2163063       39   131072       60         -1000 mdnsd
+I/        (    0): [    414]  9999   414  2690992      719   241664      255         -1000 traced_probes
+I/        (    0): [    416]  9999   416  2689695      478   217088      106         -1000 traced
+I/        (    0): [    417]  1047   417    14812       59   188416      674         -1000 cameraserver
+I/        (    0): [    418]  1019   418     6552       37    90112      247         -1000 drmserver
+I/        (    0): [    421]  1067   421  2690492      561   176128      240         -1000 Binder:421_2
+I/        (    0): [    422]     0   422  2691952      610   241664      402         -1000 Binder:422_2
+I/        (    0): [    423]  1071   423  2699700     5292   315392      562         -1000 Binder:423_2
+I/        (    0): [    424]  1017   424  2691787      593   217088      365         -1000 keystore
+I/        (    0): [    425]  1040   425  2698781      811   339968      834         -1000 mediaextractor
+I/        (    0): [    426]  1013   426  2691406      569   196608      285         -1000 mediametrics
+I/        (    0): [    428]  1013   428    21682      180   204800      725         -1000 mediaserver
+I/        (    0): [    432]     0   432  2691159      570   204800      241         -1000 storaged
+I/        (    0): [    434]  1010   434  2691460      576   225280      291         -1000 wificond
+I/        (    0): [    437]  1046   437    13371       35   176128      772         -1000 omx@1.0-service
+I/        (    0): [    441]  1001   441  2694188      570   241664      425         -1000 libgoldfish-ril
+I/        (    0): [    446]  1046   446  2702251      562   352256      838         -1000 mediaswcodec
+I/        (    0): [    451]  1000   451  2691007      502   188416      269         -1000 gatekeeperd
+I/        (    0): [    458]  1000   458  2689960      521   196608      199         -1000 face@1.0-servic
+I/        (    0): [    467]  1000   467  2690230      488   212992      213         -1000 fingerprint@2.1
+I/        (    0): [    492]  1070   492  2689010      595   151552        0         -1000 llkd
+I/        (    0): [    496]     0   496  2689219      549    98304      112         -1000 netmgr
+I/        (    0): [    499]     0   499  2689720      334   114688      175         -1000 wifi_forwarder
+I/        (    0): [    502]     0   502  2689057      323    94208      125         -1000 dhcpclient
+I/        (    0): [    505]  1010   505  2689990      590   208896      187         -1000 hostapd_nohidl
+I/        (    0): [    509]  1000   509  3482702     6661  1740800    11492          -900 Binder:509_3
+I/        (    0): [    607]  9999   607  2689927      526   192512      196         -1000 classifier@1.0-
+I/        (    0): [    624]  1071   624  2690957      621   192512      505         -1000 iorap.prefetche
+I/        (    0): [    703]  1010   703  2692674      247   249856      364         -1000 wpa_supplicant
+I/        (    0): [    704]  1002   704  3242336     2029  1032192     7732          -700 droid.bluetooth
+I/        (    0): [    713] 10121   713  3260202     2288  1323008    15884          -800 ndroid.systemui
+I/        (    0): [    728] 10126   728  3233024     2476   950272     7486           100 ssioncontroller
+I/        (    0): [    911]  1021   911  2690862      514   204800      259         -1000 gnss@2.0-servic
+I/        (    0): [    912]  1053   912   442240       35   643072     7142         -1000 webview_zygote
+I/        (    0): [    928] 10117   928  3253580     3579  1187840    12036           100 droid.launcher3
+I/        (    0): [    953]  1073   953  3232029     2167   991232     7904          -800 rkstack.process
+I/        (    0): [   1017]  1068  1017  3228098     2078   884736     7091          -800 com.android.se
+I/        (    0): [   1052]  1001  1052  3240978     1908  1110016    11806          -800 m.android.phone
+I/        (    0): [   1326] 10104  1326  3231587     2619   987136     7004           200 putmethod.latin
+I/        (    0): [   1353] 10122  1353  3236502     2189   954368     7077           100 id.ext.services
+I/        (    0): [   1409] 10127  1409  3234182     2938  1056768    11100          -700 rs.media.module
+I/        (    0): [   1429]  1001  1429  3227937     2204   884736     7004          -800 .ims.rcsservice
+I/        (    0): [   1455]  1000  1455  3227720     2184   888832     6979          -800 or.multidisplay
+I/        (    0): [   1860]  2000  1860  2690435      527   192512      205         -1000 abb
+I/        (    0): [   2060] 10130  2060  3908832   382569  6422528   293100             0 om.company.game
+I/oom-kill(    0): constraint=CONSTRAINT_NONE,nodemask=(null),cpuset=/,mems_allowed=0,global_oom,task_memcg=/,task=om.company.game,pid=2060,uid=10130
+E/        (    0): Out of memory: Killed process 2060 (om.company.game) total-vm:15635328kB, anon-rss:1530116kB, file-rss:0kB, shmem-rss:160kB, UID:10130 pgtables:6272kB oom_score_adj:0
+I/lowmemorykiller(  157): Kill 'com.android.dialer' (1574), uid 10099, oom_adj 250 to free 9616kB; reason: device is low on swap (0kB < 152144kB) and thrashing (129%)
+I/Zygote  (  283): Process 1612 exited due to signal 9 (Killed)
+I/Zygote  (  283): Process 1574 exited due to signal 9 (Killed)
+W/system_server(  509): Long monitor contention with owner Binder:509_1E (2383) at android.os.BinderProxy android.os.BinderProxy.getInstance(long, long)(BinderProxy.java:411) waiters=1 in android.os.BinderProxy android.os.BinderProxy.getInstance(long, long) for 545ms
+W/system_server(  509): Long monitor contention with owner Binder:509_1E (2383) at android.os.BinderProxy android.os.BinderProxy.getInstance(long, long)(BinderProxy.java:411) waiters=2 in android.os.BinderProxy android.os.BinderProxy.getInstance(long, long) for 615ms
+W/system_server(  509): Long monitor contention with owner Binder:509_1E (2383) at android.os.BinderProxy android.os.BinderProxy.getInstance(long, long)(BinderProxy.java:411) waiters=3 in android.os.BinderProxy android.os.BinderProxy.getInstance(long, long) for 615ms
+W/system_server(  509): Long monitor contention with owner Binder:509_1E (2383) at android.os.BinderProxy android.os.BinderProxy.getInstance(long, long)(BinderProxy.java:411) waiters=0 in android.os.BinderProxy android.os.BinderProxy.getInstance(long, long) for 615ms
+D/CountryDetector(  509): No listener is left
+I/oom_reaper(    0): reaped process 2060 (om.company.game), now anon-rss:0kB, file-rss:0kB, shmem-rss:4kB
+I/Zygote  (  283): Process 2060 exited due to signal 9 (Killed)
+W/InputDispatcher(  509): channel '31b6198 com.company.game/com.company.game.RunnerActivity (server)' ~ Consumer closed input channel or an error occurred.  events=0x9
+E/InputDispatcher(  509): channel '31b6198 com.company.game/com.company.game.RunnerActivity (server)' ~ Channel is unrecoverably broken and will be disposed!
+I/WindowManager(  509): WIN DEATH: Window{31b6198 u0 com.company.game/com.company.game.RunnerActivity}
+W/InputDispatcher(  509): Attempted to unregister already unregistered input channel '31b6198 com.company.game/com.company.game.RunnerActivity (server)'
+W/EmuHWC2 (  301): No layers, exit, buffer 0x0
+W/EmuHWC2 (  301): No layers, exit, buffer 0x0
+W/system_server(  509): Long monitor contention with owner Binder:509_D (1597) at void com.android.server.wm.WindowState$DeathRecipient.binderDied()(WindowState.java:2822) waiters=1 in int com.android.server.wm.ActivityTaskManagerService$LocalService.getTopProcessState() for 161ms
+I/ActivityManager(  509): Process com.android.calendar (pid 2086) has died: cch+65 CEM 
+I/libprocessgroup(  509): Successfully killed process cgroup uid 10109 pid 2086 in 0ms
+I/ActivityManager(  509): Process com.android.contacts (pid 2149) has died: cch+55 CEM 
+I/libprocessgroup(  509): Successfully killed process cgroup uid 10098 pid 2149 in 0ms
+W/lowmemorykiller(  157): Failed to open /proc/2123/oom_score_adj; errno=2: process 2123 might have been killed
+I/ActivityManager(  509): Process com.android.camera2 (pid 2123) has died: cch+55 CEM 
+I/libprocessgroup(  509): Successfully killed process cgroup uid 10111 pid 2123 in 0ms
+I/ActivityManager(  509): Process com.android.dynsystem (pid 2195) has died: cch+45 CEM 
+W/lowmemorykiller(  157): Failed to open /proc/2214/oom_score_adj; errno=2: process 2214 might have been killed
+W/lowmemorykiller(  157): Failed to open /proc/2340/oom_score_adj; errno=2: process 2340 might have been killed
+W/lowmemorykiller(  157): Failed to open /proc/2319/oom_score_adj; errno=2: process 2319 might have been killed
+W/lowmemorykiller(  157): Failed to open /proc/1117/oom_score_adj; errno=2: process 1117 might have been killed
+W/lowmemorykiller(  157): Failed to open /proc/2018/oom_score_adj; errno=2: process 2018 might have been killed
+W/lowmemorykiller(  157): Failed to open /proc/2271/oom_score_adj; errno=2: process 2271 might have been killed
+W/lowmemorykiller(  157): Failed to open /proc/1832/oom_score_adj; errno=2: process 1832 might have been killed
+W/lowmemorykiller(  157): Failed to open /proc/2233/oom_score_adj; errno=2: process 2233 might have been killed
+W/lowmemorykiller(  157): Failed to open /proc/2173/oom_score_adj; errno=2: process 2173 might have been killed
+I/ActivityManager(  509): Process com.android.deskclock (pid 2173) has died: cch+95 CEM 
+I/libprocessgroup(  509): Successfully killed process cgroup uid 1000 pid 2195 in 0ms
+I/libprocessgroup(  509): Successfully killed process cgroup uid 10106 pid 2173 in 0ms
+W/system_server(  509): Long monitor contention with owner Binder:509_13 (2119) at void com.android.server.am.ActivityManagerService$AppDeathRecipient.binderDied()(ActivityManagerService.java:1602) waiters=5 in void com.android.server.am.ActivityManagerService$AppDeathRecipient.binderDied() for 1.082s
+I/ActivityManager(  509): Process com.android.managedprovisioning (pid 2233) has died: cch+85 CEM 
+I/libprocessgroup(  509): Successfully killed process cgroup uid 10074 pid 2233 in 0ms
+W/system_server(  509): Long monitor contention with owner Binder:509_13 (2119) at void com.android.server.am.ActivityManagerService$AppDeathRecipient.binderDied()(ActivityManagerService.java:1602) waiters=6 in void com.android.server.am.ActivityManagerService$AppDeathRecipient.binderDied() for 1.081s
+I/ActivityManager(  509): Process com.android.messaging (pid 1832) has died: cch+75 CEM 
+W/system_server(  509): Long monitor contention with owner Binder:509_13 (2119) at void com.android.server.am.ActivityManagerService$AppDeathRecipient.binderDied()(ActivityManagerService.java:1602) waiters=7 in void com.android.server.am.ActivityManagerService$AppDeathRecipient.binderDied() for 1.080s
+I/ActivityManager(  509): Process com.android.onetimeinitializer (pid 2271) has died: cch+65 CEM 
+W/system_server(  509): Long monitor contention with owner Binder:509_13 (2119) at void com.android.server.am.ActivityManagerService$AppDeathRecipient.binderDied()(ActivityManagerService.java:1602) waiters=8 in void com.android.server.am.ActivityManagerService$AppDeathRecipient.binderDied() for 1.081s
+I/libprocessgroup(  509): Successfully killed process cgroup uid 10102 pid 1832 in 0ms
+I/libprocessgroup(  509): Successfully killed process cgroup uid 10096 pid 2271 in 0ms
+I/ActivityManager(  509): Process com.android.packageinstaller (pid 2018) has died: cch+55 CEM 
+I/libprocessgroup(  509): Successfully killed process cgroup uid 10070 pid 2018 in 0ms
+W/system_server(  509): Long monitor contention with owner Binder:509_13 (2119) at void com.android.server.am.ActivityManagerService$AppDeathRecipient.binderDied()(ActivityManagerService.java:1602) waiters=9 in void com.android.server.am.ActivityManagerService$AppDeathRecipient.binderDied() for 1.082s
+I/ActivityManager(  509): Process com.android.settings (pid 1117) has died: cch+45 CEM 
+I/libprocessgroup(  509): Successfully killed process cgroup uid 1000 pid 1117 in 0ms
+W/EmuHWC2 (  301): No layers, exit, buffer 0x0
+W/system_server(  509): Long monitor contention with owner Binder:509_13 (2119) at void com.android.server.am.ActivityManagerService$AppDeathRecipient.binderDied()(ActivityManagerService.java:1602) waiters=10 in void com.android.server.am.ActivityManagerService$AppDeathRecipient.binderDied() for 1.093s
+I/ActivityManager(  509): Process com.android.shell (pid 2319) has died: cch+35 CEM 
+I/libprocessgroup(  509): Successfully killed process cgroup uid 2000 pid 2319 in 0ms
+W/system_server(  509): Long monitor contention with owner Binder:509_13 (2119) at void com.android.server.am.ActivityManagerService$AppDeathRecipient.binderDied()(ActivityManagerService.java:1602) waiters=11 in void com.android.server.am.ActivityManagerService$AppDeathRecipient.binderDied() for 1.094s
+I/ActivityManager(  509): Process com.android.traceur (pid 2340) has died: cch+25 CEM 
+I/libprocessgroup(  509): Successfully killed process cgroup uid 10088 pid 2340 in 0ms
+W/system_server(  509): Long monitor contention with owner Binder:509_13 (2119) at void com.android.server.am.ActivityManagerService$AppDeathRecipient.binderDied()(ActivityManagerService.java:1602) waiters=12 in void com.android.server.am.ActivityManagerService$AppDeathRecipient.binderDied() for 1.097s
+I/ActivityManager(  509): Process com.android.gallery3d (pid 2214) has died: cch+15 CEM 
+W/system_server(  509): Long monitor contention with owner Binder:509_13 (2119) at void com.android.server.am.ActivityManagerService$AppDeathRecipient.binderDied()(ActivityManagerService.java:1602) waiters=13 in void com.android.server.am.ActivityManagerService$AppDeathRecipient.binderDied() for 1.098s
+I/ActivityManager(  509): Process com.android.providers.calendar (pid 2297) has died: cch+5 CEM 
+W/system_server(  509): Long monitor contention with owner Binder:509_13 (2119) at void com.android.server.am.ActivityManagerService$AppDeathRecipient.binderDied()(ActivityManagerService.java:1602) waiters=14 in void com.android.server.am.ActivityManagerService$AppDeathRecipient.binderDied() for 1.091s
+I/libprocessgroup(  509): Successfully killed process cgroup uid 10112 pid 2214 in 0ms
+I/libprocessgroup(  509): Successfully killed process cgroup uid 10066 pid 2297 in 0ms
+I/libprocessgroup(  509): Successfully killed process cgroup uid 10063 pid 1287 in 0ms
+I/ActivityManager(  509): Process com.android.cellbroadcastreceiver (pid 1287) has died: prev LAST
+W/system_server(  509): Long monitor contention with owner Binder:509_13 (2119) at void com.android.server.am.ActivityManagerService$AppDeathRecipient.binderDied()(ActivityManagerService.java:1602) waiters=15 in void com.android.server.am.ActivityManagerService.dispatchUidsChanged() for 1.090s
+W/Looper  (  509): Slow dispatch took 2437ms android.ui h=com.android.server.am.ActivityManagerService$UiHandler c=null m=53
+W/system_server(  509): Long monitor contention with owner Binder:509_13 (2119) at void com.android.server.am.ActivityManagerService$AppDeathRecipient.binderDied()(ActivityManagerService.java:1602) waiters=16 in void com.android.server.am.ActivityManagerService$LocalService.setHasOverlayUi(int, boolean) for 1.066s
+W/ActivityManager(  509): setHasOverlayUi called on unknown pid: 1117
+W/system_server(  509): Long monitor contention with owner Binder:509_13 (2119) at void com.android.server.am.ActivityManagerService$AppDeathRecipient.binderDied()(ActivityManagerService.java:1602) waiters=17 in boolean com.android.server.am.ActivityManagerService.isUidActive(int, java.lang.String) for 980ms
+I/ActivityManager(  509): Process android.process.acore (pid 1671) has died: prev LAST
+I/libprocessgroup(  509): Successfully killed process cgroup uid 10065 pid 1671 in 0ms
+I/ActivityManager(  509): Process android.process.media (pid 1612) has died: prev LAST
+I/ActivityManager(  509): Process com.android.dialer (pid 1574) has died: prcl TRNB
+I/libprocessgroup(  509): Successfully killed process cgroup uid 10064 pid 1612 in 0ms
+I/libprocessgroup(  509): Successfully killed process cgroup uid 10099 pid 1574 in 0ms
+W/ActivityManager(  509): Scheduling restart of crashed service com.android.dialer/com.android.voicemail.impl.scheduling.TaskSchedulerJobService in 1000ms for connection
+I/libprocessgroup(  509): Successfully killed process cgroup uid 10130 pid 2060 in 0ms
+I/ActivityManager(  509): Process com.company.game (pid 2060) has died: fg  TOP 
+W/ActivityTaskManager(  509): Force removing ActivityRecord{597c6af u0 com.company.game/.RunnerActivity t9}: app died, no saved state
+W/EmuHWC2 (  301): No layers, exit, buffer 0x0
+W/InputReader(  509): Device virtio_input_multi_touch_10 is associated with display ADISPLAY_ID_NONE.
+W/InputReader(  509): Device virtio_input_multi_touch_4 is associated with display ADISPLAY_ID_NONE.
+W/InputReader(  509): Device virtio_input_multi_touch_11 is associated with display ADISPLAY_ID_NONE.
+W/InputReader(  509): Device virtio_input_multi_touch_5 is associated with display ADISPLAY_ID_NONE.
+W/InputReader(  509): Device virtio_input_multi_touch_2 is associated with display ADISPLAY_ID_NONE.
+W/InputReader(  509): Device virtio_input_multi_touch_8 is associated with display ADISPLAY_ID_NONE.
+W/InputReader(  509): Device virtio_input_multi_touch_6 is associated with display ADISPLAY_ID_NONE.
+W/InputReader(  509): Device virtio_input_multi_touch_3 is associated with display ADISPLAY_ID_NONE.
+W/InputReader(  509): Device virtio_input_multi_touch_9 is associated with display ADISPLAY_ID_NONE.
+W/InputReader(  509): Device virtio_input_multi_touch_7 is associated with display ADISPLAY_ID_NONE.
+W/InputReader(  509): Device virtio_input_multi_touch_10 is associated with display ADISPLAY_ID_NONE.
+W/InputReader(  509): Device virtio_input_multi_touch_4 is associated with display ADISPLAY_ID_NONE.
+W/InputReader(  509): Device virtio_input_multi_touch_11 is associated with display ADISPLAY_ID_NONE.
+W/InputReader(  509): Device virtio_input_multi_touch_5 is associated with display ADISPLAY_ID_NONE.
+W/InputReader(  509): Device virtio_input_multi_touch_2 is associated with display ADISPLAY_ID_NONE.
+W/InputReader(  509): Device virtio_input_multi_touch_8 is associated with display ADISPLAY_ID_NONE.
+W/InputReader(  509): Device virtio_input_multi_touch_6 is associated with display ADISPLAY_ID_NONE.
+W/InputReader(  509): Device virtio_input_multi_touch_3 is associated with display ADISPLAY_ID_NONE.
+W/InputReader(  509): Device virtio_input_multi_touch_9 is associated with display ADISPLAY_ID_NONE.
+W/InputReader(  509): Device virtio_input_multi_touch_7 is associated with display ADISPLAY_ID_NONE.
+W/Looper  (  509): Slow delivery took 2400ms android.ui h=com.android.server.am.ActivityManagerService$UiHandler c=null m=31
+W/ActivityManager(  509): setHasOverlayUi called on unknown pid: 2060
+W/EmuHWC2 (  301): No layers, exit, buffer 0x0
+I/chatty  (  301): uid=1000(system) composer@2.3-se identical 4 lines
+W/EmuHWC2 (  301): No layers, exit, buffer 0x0
+W/system_server(  509): Long monitor contention with owner android.bg (550) at android.view.Display android.app.ResourcesManager.getAdjustedDisplay(int, android.view.DisplayAdjustments)(ResourcesManager.java:303) waiters=0 in java.util.ArrayList android.app.ActivityThread.collectComponentCallbacks(boolean, android.content.res.Configuration) for 2.365s
+E/system_server(  509): No package ID 7f found for ID 0x7f080271.
+E/system_server(  509): No package ID 7f found for ID 0x7f1212ec.
+W/Looper  (  509): Slow dispatch took 2373ms main h=android.app.ActivityThread$H c=<recycled PooledLambda@15cad2d> m=0
+W/Looper  (  509): Slow delivery took 1654ms main h=android.os.Handler c=ServiceConnector@263(Intent { act=android.permission.PermissionControllerService cmp=com.android.permissioncontroller/.permission.service.PermissionControllerServiceImpl }, user: 0)[Unbinding...] m=0
+E/system_server(  509): No package ID 7f found for ID 0x7f080270.
+E/system_server(  509): No package ID 7f found for ID 0x7f120592.
+E/system_server(  509): No package ID 7f found for ID 0x7f08026f.
+E/system_server(  509): No package ID 7f found for ID 0x7f120c2b.
+W/Looper  (  509): Drained
+W/EmuHWC2 (  301): No layers, exit, buffer 0x0
+W/Looper  (  509): Drained
+W/EmuHWC2 (  301): No layers, exit, buffer 0x0
+D/goldfish-address-space(  300): claimShared: Ask to claim region [0x3fe5ee000 0x3fe6b6000]
+D/goldfish-address-space(  300): claimShared: Ask to claim region [0x3fe6b6000 0x3fe77e000]
+D/goldfish-address-space(  300): claimShared: Ask to claim region [0x3fe77e000 0x3fe846000]
+W/EmuHWC2 (  301): No layers, exit, buffer 0x0
+W/VoiceInteractionManager(  509): no available voice interaction services found for user 0
+W/EmuHWC2 (  301): No layers, exit, buffer 0x0
+D/goldfish-address-space(  300): claimShared: Ask to claim region [0x3fe6b6000 0x3fe77e000]
+W/InputReader(  509): Device virtio_input_multi_touch_10 is associated with display ADISPLAY_ID_NONE.
+W/InputReader(  509): Device virtio_input_multi_touch_4 is associated with display ADISPLAY_ID_NONE.
+W/InputReader(  509): Device virtio_input_multi_touch_11 is associated with display ADISPLAY_ID_NONE.
+W/InputReader(  509): Device virtio_input_multi_touch_5 is associated with display ADISPLAY_ID_NONE.
+W/InputReader(  509): Device virtio_input_multi_touch_2 is associated with display ADISPLAY_ID_NONE.
+W/InputReader(  509): Device virtio_input_multi_touch_8 is associated with display ADISPLAY_ID_NONE.
+W/InputReader(  509): Device virtio_input_multi_touch_6 is associated with display ADISPLAY_ID_NONE.
+W/InputReader(  509): Device virtio_input_multi_touch_3 is associated with display ADISPLAY_ID_NONE.
+W/InputReader(  509): Device virtio_input_multi_touch_9 is associated with display ADISPLAY_ID_NONE.
+W/InputReader(  509): Device virtio_input_multi_touch_7 is associated with display ADISPLAY_ID_NONE.
+I/chatty  (  509): uid=1000(system) android.bg identical 2 lines
+W/VoiceInteractionManager(  509): no available voice interaction services found for user 0
+W/ActivityTaskManager(  509): Current config: {1.0 310mcc260mnc [en_US] ldltr sw320dp w640dp h296dp 160dpi nrml long land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 640, 320) mAppBounds=Rect(0, 0 - 640, 320) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} s.25} unchanged for IME proc com.android.inputmethod.latin
+I/ActivityTaskManager(  509): Config changes=20000480 {1.0 310mcc260mnc [en_US] ldltr sw320dp w320dp h616dp 160dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 320, 640) mAppBounds=Rect(0, 0 - 320, 640) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.62}
+D/goldfish-address-space(  300): claimShared: Ask to claim region [0x3fe77e000 0x3fe846000]
+W/ActivityTaskManager(  509): Current config: {1.0 310mcc260mnc [en_US] ldltr sw320dp w640dp h296dp 160dpi nrml long land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 640, 320) mAppBounds=Rect(0, 0 - 640, 320) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} s.25} unchanged for IME proc com.android.inputmethod.latin
+I/WindowManager(  509): Override config changes=20000480 {1.0 310mcc260mnc [en_US] ldltr sw320dp w320dp h616dp 160dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 320, 640) mAppBounds=Rect(0, 0 - 320, 640) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.62} for displayId=0
+V/ActivityTaskManager(  509): Sending to IME proc com.android.inputmethod.latin new config {1.0 310mcc260mnc [en_US] ldltr sw320dp w320dp h616dp 160dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 320, 640) mAppBounds=Rect(0, 0 - 320, 640) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.62}
+W/ActivityTaskManager(  509): Current config: {1.0 310mcc260mnc [en_US] ldltr sw320dp w320dp h616dp 160dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 320, 640) mAppBounds=Rect(0, 0 - 320, 640) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.62} unchanged for IME proc com.android.inputmethod.latin
+I/InputManager-JNI(  509): Viewport [0] to add: local:8141241408256768, isActive: true
+D/goldfish-address-space(  300): claimShared: Ask to claim region [0x3fe5ee000 0x3fe6b6000]
+D/goldfish-address-space(  300): claimShared: Ask to claim region [0x3fe77e000 0x3fe846000]
+I/InputReader(  509): Reconfiguring input devices, changes=DISPLAY_INFO | 
+I/InputReader(  509): Touch device 'virtio_input_multi_touch_10' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+I/InputReader(  509): Device reconfigured: id=12, name='virtio_input_multi_touch_1', size 320x640, orientation 0, mode 1, display id 0
+I/InputReader(  509): Touch device 'virtio_input_multi_touch_4' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+I/InputReader(  509): Touch device 'virtio_input_multi_touch_11' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+I/InputReader(  509): Touch device 'virtio_input_multi_touch_5' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+I/InputReader(  509): Touch device 'virtio_input_multi_touch_2' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+I/InputReader(  509): Touch device 'virtio_input_multi_touch_8' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+I/InputReader(  509): Touch device 'virtio_input_multi_touch_6' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+I/InputReader(  509): Touch device 'virtio_input_multi_touch_3' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+I/InputReader(  509): Touch device 'virtio_input_multi_touch_9' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+I/InputReader(  509): Touch device 'virtio_input_multi_touch_7' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+D/StatusBar(  713): disable<e i a s b h r c s > disable2<q i n >
+D/goldfish-address-space(  300): claimShared: Ask to claim region [0x3fe846000 0x3fe84e000]
+D/goldfish-address-space(  300): claimShared: Ask to claim region [0x3fe84e000 0x3fe856000]
+D/goldfish-address-space(  300): claimShared: Ask to claim region [0x3fe856000 0x3fe85e000]
+I/MediaProvider( 1409): Scanned internal due to REASON_MOUNTED, found 230 items in 12266ms, 224 inserts 6 updates 0 deletes
+I/MediaProvider( 1409): Using lower FS for /product/media/audio/ringtones/Ring_Synth_04.ogg
+I/MediaProvider( 1409): Using lower FS for /product/media/audio/notifications/pixiedust.ogg
+I/MediaProvider( 1409): Using lower FS for /product/media/audio/alarms/Alarm_Classic.ogg
+E/StorageManager( 1409): Failed to set extended attributes for /storage/emulated/0/Android to set project id.: Permission denied
+W/MediaProvider( 1409): Failed to update quota type for /storage/emulated/0/Android
+W/MediaProvider( 1409): java.io.IOException: Failed to update quota type for /storage/emulated/0/Android
+W/MediaProvider( 1409): 	at android.os.storage.StorageManager.updateExternalStorageFileQuotaType(StorageManager.java:2512)
+W/MediaProvider( 1409): 	at com.android.providers.media.MediaProvider.updateQuotaTypeForFileInternal(MediaProvider.java:585)
+W/MediaProvider( 1409): 	at com.android.providers.media.MediaProvider.updateQuotaTypeForUri(MediaProvider.java:560)
+W/MediaProvider( 1409): 	at com.android.providers.media.MediaProvider.access$800(MediaProvider.java:222)
+W/MediaProvider( 1409): 	at com.android.providers.media.MediaProvider$3.lambda$onInsert$0(MediaProvider.java:611)
+W/MediaProvider( 1409): 	at com.android.providers.media.MediaProvider$3.lambda$onInsert$0$MediaProvider$3(Unknown Source:0)
+W/MediaProvider( 1409): 	at com.android.providers.media.-$$Lambda$MediaProvider$3$OA4Hj-5lam3D4oprnbu7ZpL-f_E.run(Unknown Source:10)
+W/MediaProvider( 1409): 	at android.os.Handler.handleCallback(Handler.java:938)
+W/MediaProvider( 1409): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+W/MediaProvider( 1409): 	at android.os.Looper.loop(Looper.java:223)
+W/MediaProvider( 1409): 	at android.os.HandlerThread.run(HandlerThread.java:67)
+E/StorageManager( 1409): Failed to set extended attributes for /storage/emulated/0/Android/media to set project id.: Permission denied
+W/MediaProvider( 1409): Failed to update quota type for /storage/emulated/0/Android/media
+W/MediaProvider( 1409): java.io.IOException: Failed to update quota type for /storage/emulated/0/Android/media
+W/MediaProvider( 1409): 	at android.os.storage.StorageManager.updateExternalStorageFileQuotaType(StorageManager.java:2512)
+W/MediaProvider( 1409): 	at com.android.providers.media.MediaProvider.updateQuotaTypeForFileInternal(MediaProvider.java:585)
+W/MediaProvider( 1409): 	at com.android.providers.media.MediaProvider.updateQuotaTypeForUri(MediaProvider.java:560)
+W/MediaProvider( 1409): 	at com.android.providers.media.MediaProvider.access$800(MediaProvider.java:222)
+W/MediaProvider( 1409): 	at com.android.providers.media.MediaProvider$3.lambda$onInsert$0(MediaProvider.java:611)
+W/MediaProvider( 1409): 	at com.android.providers.media.MediaProvider$3.lambda$onInsert$0$MediaProvider$3(Unknown Source:0)
+W/MediaProvider( 1409): 	at com.android.providers.media.-$$Lambda$MediaProvider$3$OA4Hj-5lam3D4oprnbu7ZpL-f_E.run(Unknown Source:10)
+W/MediaProvider( 1409): 	at android.os.Handler.handleCallback(Handler.java:938)
+W/MediaProvider( 1409): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+W/MediaProvider( 1409): 	at android.os.Looper.loop(Looper.java:223)
+W/MediaProvider( 1409): 	at android.os.HandlerThread.run(HandlerThread.java:67)
+I/MediaProvider( 1409): Scanned external_primary due to REASON_MOUNTED, found 14 items in 23ms, 3 inserts 0 updates 0 deletes
+I/MediaProvider( 1409): End Intent { act=android.intent.action.MEDIA_MOUNTED dat=file:///storage/emulated/0 flg=0x5000010 cmp=com.android.providers.media.module/com.android.providers.media.MediaService (has extras) }
+I/MediaProvider( 1409): Begin Intent { act=android.intent.action.MEDIA_MOUNTED dat=file:///storage/emulated/0 flg=0x5000010 cmp=com.android.providers.media.module/com.android.providers.media.MediaService (has extras) }
+W/ModernMediaScanner( 1409): Failed to visit /system/media: java.nio.file.NoSuchFileException: /system/media
+I/MediaProvider( 1409): Scanned internal due to REASON_MOUNTED, found 0 items in 0ms, 0 inserts 0 updates 0 deletes
+W/ModernMediaScanner( 1409): Failed to visit /oem/media: java.nio.file.NoSuchFileException: /oem/media
+I/MediaProvider( 1409): Scanned internal due to REASON_MOUNTED, found 0 items in 1ms, 0 inserts 0 updates 0 deletes
+I/BpBinder(  158): onLastStrongRef automatically unlinking death recipients: <uncached descriptor>
+I/AidlLazyServiceRegistrar(    0): Trying to shut down the service. No clients in use for any service in process.
+I/AidlLazyServiceRegistrar(    0): Unregistered all clients and exiting
+I/init    (    0): Service 'apexd' (pid 214) exited with status 0 oneshot service took 30.914000 seconds in background
+I/init    (    0): Sending signal 9 to service 'apexd' (pid 214) process group...
+I/libprocessgroup(    0): Successfully killed process cgroup uid 0 pid 214 in 0ms
+I/MediaProvider( 1409): Scanned internal due to REASON_MOUNTED, found 230 items in 1690ms, 0 inserts 223 updates 0 deletes
+I/MediaProvider( 1409): Scanned external_primary due to REASON_MOUNTED, found 14 items in 7ms, 0 inserts 0 updates 0 deletes
+I/MediaProvider( 1409): End Intent { act=android.intent.action.MEDIA_MOUNTED dat=file:///storage/emulated/0 flg=0x5000010 cmp=com.android.providers.media.module/com.android.providers.media.MediaService (has extras) }
+I/MediaProvider( 1409): Begin Intent { act=android.intent.action.MEDIA_MOUNTED dat=file:///storage/emulated/0 flg=0x5000010 cmp=com.android.providers.media.module/com.android.providers.media.MediaService (has extras) }
+W/ModernMediaScanner( 1409): Failed to visit /system/media: java.nio.file.NoSuchFileException: /system/media
+I/MediaProvider( 1409): Scanned internal due to REASON_MOUNTED, found 0 items in 1ms, 0 inserts 0 updates 0 deletes
+W/ModernMediaScanner( 1409): Failed to visit /oem/media: java.nio.file.NoSuchFileException: /oem/media
+I/MediaProvider( 1409): Scanned internal due to REASON_MOUNTED, found 0 items in 0ms, 0 inserts 0 updates 0 deletes
+I/MediaProvider( 1409): Scanned internal due to REASON_MOUNTED, found 230 items in 108ms, 0 inserts 7 updates 0 deletes
+I/MediaProvider( 1409): Scanned external_primary due to REASON_MOUNTED, found 14 items in 6ms, 0 inserts 0 updates 0 deletes
+I/MediaProvider( 1409): End Intent { act=android.intent.action.MEDIA_MOUNTED dat=file:///storage/emulated/0 flg=0x5000010 cmp=com.android.providers.media.module/com.android.providers.media.MediaService (has extras) }
+E/TaskPersister(  509): File error accessing recents directory (directory doesn't exist?).
+D/CompatibilityChangeReporter(  509): Compat change id reported: 135634846; UID 10123; state: DISABLED
+D/CompatibilityChangeReporter(  509): Compat change id reported: 143937733; UID 10123; state: ENABLED
+D/Zygote  (  283): Forked child process 2393
+I/ActivityManager(  509): Start proc 2393:com.android.cellbroadcastreceiver.module/u0a123 for broadcast {com.android.cellbroadcastreceiver.module/com.android.cellbroadcastreceiver.CellBroadcastReceiver}
+W/receiver.modul( 2393): Unexpected CPU variant for X86 using defaults: x86_64
+I/Telephony( 1052): isRttCurrentlySupported -- regular acct, hasVoiceAvailability: false
+I/Telephony( 1052):  isRttSupported: false
+I/Telephony( 1052):  isRoaming: false
+I/Telephony( 1052):  isOnWfc: false
+I/adbd    (  395): jdwp connection from 2393
+E/libprocessgroup(  509): AddTidToCgroup failed to write '2411'; fd=63: Invalid argument
+E/libprocessgroup(  509): Failed to add task into cgroup
+W/libprocessgroup(  509): ExecuteForTask failed for aggregate profile: Invalid argument
+D/NetworkSecurityConfig( 2393): No Network Security Config specified, using platform default
+D/NetworkSecurityConfig( 2393): No Network Security Config specified, using platform default
+D/CellBroadcastReceiver( 2393): onReceive Intent { act=android.intent.action.SERVICE_STATE flg=0x1000010 cmp=com.android.cellbroadcastreceiver.module/com.android.cellbroadcastreceiver.CellBroadcastReceiver (has extras) }
+I/receiver.modul( 2393): Waiting for a blocking GC ProfileSaver
+E/WifiHealthMonitor(  509):  Hit PackageManager exception
+E/WifiHealthMonitor(  509): android.content.pm.PackageManager$NameNotFoundException: com.google.android.wifi
+E/WifiHealthMonitor(  509): 	at android.app.ApplicationPackageManager.getPackageInfoAsUser(ApplicationPackageManager.java:206)
+E/WifiHealthMonitor(  509): 	at android.app.ApplicationPackageManager.getPackageInfo(ApplicationPackageManager.java:178)
+E/WifiHealthMonitor(  509): 	at com.android.server.wifi.WifiHealthMonitor.extractCurrentSoftwareBuildInfo(WifiHealthMonitor.java:545)
+E/WifiHealthMonitor(  509): 	at com.android.server.wifi.WifiHealthMonitor.postBootSwBuildCheck(WifiHealthMonitor.java:477)
+E/WifiHealthMonitor(  509): 	at com.android.server.wifi.WifiHealthMonitor.postBootDetectionHandler(WifiHealthMonitor.java:468)
+E/WifiHealthMonitor(  509): 	at com.android.server.wifi.WifiHealthMonitor.access$200(WifiHealthMonitor.java:70)
+E/WifiHealthMonitor(  509): 	at com.android.server.wifi.WifiHealthMonitor$2.onAlarm(WifiHealthMonitor.java:163)
+E/WifiHealthMonitor(  509): 	at android.app.AlarmManager$ListenerWrapper.run(AlarmManager.java:239)
+E/WifiHealthMonitor(  509): 	at android.os.Handler.handleCallback(Handler.java:938)
+E/WifiHealthMonitor(  509): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+E/WifiHealthMonitor(  509): 	at android.os.Looper.loop(Looper.java:223)
+E/WifiHealthMonitor(  509): 	at android.os.HandlerThread.run(HandlerThread.java:67)
+D/WifiNl80211Manager(  509): Scan result ready event
+D/WifiNative(  509): Scan result ready event
+D/KeyguardClockSwitch(  713): Updating clock: 958
+D/ConnectivityService(  509): handleLingerComplete for [100 CELLULAR]
+D/logd    (    0): logdr: UID=2000 GID=2000 PID=2416 n tail=0 logMask=99 pid=0 start=0ns timeout=0ns
