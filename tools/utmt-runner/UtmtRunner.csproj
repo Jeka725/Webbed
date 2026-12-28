@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>13.0</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>UtmtRunner</AssemblyName>
+    <RootNamespace>UtmtRunner</RootNamespace>
+    <NoWarn>1591</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- UndertaleModLib из GameMaker-Mobiler (клонируется в CI в корень gm-mobiler) -->
+    <ProjectReference Include="../../gm-mobiler/UndertaleModLib/UndertaleModLib.csproj" />
+  </ItemGroup>
+
+</Project>

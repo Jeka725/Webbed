@@ -35,7 +35,29 @@ sed -i 's/android:versionName="[^"]*"/android:versionName="1.0.0"/g' "$PROJ/Andr
 
 echo "==> Внедрение game.droid и ассетов"
 mkdir -p "$PROJ/assets"
-cp game_files/data.win "$PROJ/assets/game.droid"
+
+# Патч data.win: нейтрализовать GOG.gml (требует dotnet + gm-mobiler)
+PATCHED_DATA="$WORK/data.win.patched"
+if [ -f "$PATCHED_DATA" ]; then
+  echo "==> Используется уже патченный data.win: $PATCHED_DATA"
+else
+  echo "==> Патч data.win: замена gog_* функций на заглушки + очистка EXTN"
+  if ! command -v dotnet >/dev/null 2>&1; then
+    echo "ПРЕДУПРЕЖДЕНИЕ: dotnet не найден — пропуск патча (используется оригинал data.win)."
+    cp game_files/data.win "$PATCHED_DATA"
+  else
+    if [ ! -d gm-mobiler ]; then
+      echo "==> Клонируем GameMaker-Mobiler (UndertaleModLib)"
+      git clone --depth 1 https://github.com/znm2500/GameMaker-Mobiler.git gm-mobiler
+    fi
+    dotnet build tools/utmt-runner/UtmtRunner.csproj -c Release -v minimal
+    cp game_files/data.win "$PATCHED_DATA"
+    dotnet run --project tools/utmt-runner/UtmtRunner.csproj -c Release --no-build \
+      -- game_files/data.win tools/patch_gog.csx "$PATCHED_DATA"
+  fi
+fi
+
+cp "$PATCHED_DATA" "$PROJ/assets/game.droid"
 for f in game_files/*; do
   [ -e "$f" ] || continue
   b=$(basename "$f"); [ "$b" = "data.win" ] && continue

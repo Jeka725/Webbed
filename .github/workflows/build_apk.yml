@@ -57,6 +57,27 @@ jobs:
           test -f game_files/data.win || { echo "ОШИБКА: game_files/data.win не найден"; exit 1; }
           echo "data.win размер: $(stat -c%s game_files/data.win) байт"
 
+      - name: Клонировать GameMaker-Mobiler (UndertaleModLib для патча data.win)
+        run: |
+          git clone --depth 1 https://github.com/znm2500/GameMaker-Mobiler.git gm-mobiler
+          test -f gm-mobiler/UndertaleModLib/UndertaleModLib.csproj || { echo "ОШИБКА: UndertaleModLib не найден"; exit 1; }
+
+      - name: Установить .NET SDK
+        uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: '10.0.x'
+
+      - name: Собрать runner и применить патч к data.win (нейтрализовать GOG.gml)
+        run: |
+          set -euo pipefail
+          echo "=== патч data.win: замена gog_* функций на заглушки + очистка EXTN ==="
+          dotnet build tools/utmt-runner/UtmtRunner.csproj -c Release -v minimal
+          mkdir -p build
+          cp game_files/data.win build/data.win.patched
+          dotnet run --project tools/utmt-runner/UtmtRunner.csproj -c Release --no-build \
+            -- game_files/data.win tools/patch_gog.csx build/data.win.patched
+          ls -la build/data.win.patched
+
       - name: Разобрать шаблон APK (apktool d)
         run: |
           java -jar tools/apktool.jar d -f -o build/apktool-project templates/2024.14.apk
@@ -83,7 +104,7 @@ jobs:
           PROJ=build/apktool-project
           mkdir -p "$PROJ/assets"
 
-          cp game_files/data.win "$PROJ/assets/game.droid"
+          cp build/data.win.patched "$PROJ/assets/game.droid"
 
           for f in game_files/*; do
             [ -e "$f" ] || continue
