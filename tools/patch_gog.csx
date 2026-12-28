@@ -1,13 +1,32 @@
 // Патч data.win: нейтрализует расширение GOG.gml.
-// Заменяет код каждой функции gog_* (хранится в FUNC) на заглушку return 0; / return "";
+// Заменяет код каждой функции gog_* на заглушку return 0; / return "";
 // и очищает EXTN, чтобы раннер не пытался загрузить GOG.gml.dll (которой нет на Android).
+//
+// Важно: Data.Functions может быть null (FUNC-чанк отсутствует), поэтому функции gog_*
+// берём из списков расширений (Data.Extensions[].Files[].Functions).
+// Также строим GlobalDecompileContext с не-null GlobalFunctions, чтобы избежать
+// BuildGlobalFunctionCache (он падает NullReferenceException при null Data.Functions).
 
-var importGroup = new UndertaleModLib.Compiler.CodeImportGroup(Data);
+// Избегаем NRE в BuildGlobalFunctionCache: передаём пустой кэш глобальных функций.
+var globalFunctions = new Underanalyzer.Decompiler.GlobalFunctions();
+var decompileContext = new UndertaleModLib.Decompiler.GlobalDecompileContext(Data, globalFunctions);
+var importGroup = new UndertaleModLib.Compiler.CodeImportGroup(Data, decompileContext);
 
-// Собираем имена gog_* функций и типы возврата из EXTN:
-// String -> return "";  Double -> return 0;
+// Собираем объекты функций gog_* и типы возврата.
+// Источники: списки расширений (основное) + Data.Functions (если не null).
 var stringFunctions = new System.Collections.Generic.HashSet<string>();
-int extFunctionCount = 0;
+var gogFunctions = new System.Collections.Generic.List<UndertaleModLib.Models.UndertaleFunction>();
+
+void ConsiderFunction(UndertaleModLib.Models.UndertaleFunction fn)
+{
+    if (fn is null) return;
+    var name = fn.Name?.Content;
+    if (name is null || !name.StartsWith("gog_")) return;
+    if (!gogFunctions.Any(f => f.Name?.Content == name))
+        gogFunctions.Add(fn);
+    if (fn.RetType == UndertaleModLib.Models.UndertaleExtensionVarType.String)
+        stringFunctions.Add(name);
+}
 
 if (Data.Extensions is not null)
 {
@@ -18,50 +37,42 @@ if (Data.Extensions is not null)
         {
             if (file?.Functions is null) continue;
             foreach (var fn in file.Functions)
-            {
-                var fnName = fn?.Name?.Content;
-                if (fnName is not null && fnName.StartsWith("gog_"))
-                {
-                    extFunctionCount++;
-                    if (fn.RetType == UndertaleModLib.Models.UndertaleExtensionVarType.String)
-                        stringFunctions.Add(fnName);
-                }
-            }
+                ConsiderFunction(fn);
         }
     }
 }
-ScriptMessage($"Найдено функций gog_* в EXTN: {extFunctionCount}");
 
-// Заменяем код каждой gog_* функции в FUNC на заглушку
+if (Data.Functions is not null)
+{
+    foreach (var fn in Data.Functions)
+        ConsiderFunction(fn);
+}
+
+ScriptMessage($"Найдено функций gog_*: {gogFunctions.Count}");
+
+// Заменяем код каждой gog_* функции на заглушку.
 int replaced = 0;
 int skipped = 0;
 
-if (Data.Functions is not null && Data.Code is not null)
+if (Data.Code is not null)
 {
-    foreach (var func in Data.Functions)
+    foreach (var func in gogFunctions)
     {
-        var name = func?.Name?.Content;
-        if (name is null || !name.StartsWith("gog_"))
-            continue;
+        var name = func.Name?.Content;
 
-        // Ищем code entry для этой функции.
-        // FUNC-запись хранит FirstAddress (инструкция) внутри root code entry.
-        // Сначала пробуем поиск по имени, затем — по инструкции FirstAddress.
+        // Ищем code entry: сначала по имени, затем по инструкции FirstAddress.
         UndertaleModLib.Models.UndertaleCode codeEntry = null;
 
-        // 1) Попытка: code entry с тем же именем, что и функция
-        if (Data.Code.ByName(name) is UndertaleModLib.Models.UndertaleCode byNameEntry)
+        if (name is not null && Data.Code.ByName(name) is UndertaleModLib.Models.UndertaleCode byNameEntry)
         {
             codeEntry = byNameEntry;
         }
 
-        // 2) Если не нашли — ищем root code entry, содержащий FirstAddress функции
         if (codeEntry is null && func.FirstAddress is not null)
         {
             foreach (var code in Data.Code)
             {
-                if (code?.ParentEntry is not null)
-                    continue; // только root-entries
+                if (code?.ParentEntry is not null) continue;
                 if (code.Instructions is not null && code.Instructions.Contains(func.FirstAddress))
                 {
                     codeEntry = code;
