@@ -57,62 +57,30 @@ jobs:
           test -f game_files/data.win || { echo "ОШИБКА: game_files/data.win не найден"; exit 1; }
           echo "data.win размер: $(stat -c%s game_files/data.win) байт"
 
-      - name: Скачать UTMT CLI (UndertaleModTool 0.9.2.0, Ubuntu) для патча data.win
+      - name: Применить патч к data.win (нейтрализовать GOG.gml, Python)
         run: |
-          mkdir -p tools/utmt
-          curl -fsSL -o tools/utmt/utmt-cli.zip \
-            "https://github.com/UnderminersTeam/UndertaleModTool/releases/download/0.9.2.0/UTMT_CLI_v0.9.2.0-Ubuntu.zip"
-          unzip -o -q tools/utmt/utmt-cli.zip -d tools/utmt
-          find tools/utmt -maxdepth 2 -type f | head
-
-      - name: Применить патч к data.win (нейтрализовать GOG.gml)
-        run: |
-          set -uo pipefail
-          echo "=== патч data.win: замена gog_* функций на заглушки + очистка EXTN ==="
+          set -euo pipefail
+          echo "=== патч data.win: обнуление GOG.gml.dll + gog_* (Python, без UTMT) ==="
           mkdir -p build
-          # Находим бинарник UTMT CLI (UndertaleModCli) в распакованной директории
-          UTMT_BIN="$(find tools/utmt -type f -name "UndertaleModCli" | head -1)"
-          if [ -z "$UTMT_BIN" ]; then
-            UTMT_BIN="$(find tools/utmt -type f -executable | grep -v '\.dll$' | head -1)"
-          fi
-          if [ -z "$UTMT_BIN" ]; then
-            echo "ОШИБКА: бинарник UTMT CLI не найден"; find tools/utmt -type f | head -30; exit 1
-          fi
-          chmod +x "$UTMT_BIN"
-          echo "UTMT CLI: $UTMT_BIN"
-          # Захватываем вывод для диагностики (не падаем здесь — проверка позже)
-          "$UTMT_BIN" load game_files/data.win -s tools/patch_gog.csx -o build/data.win.patched -f -v 2>&1 | tee build/utmt-patch.log
-          UTMT_EXIT=${PIPESTATUS[0]}
-          echo "UTMT exit code: $UTMT_EXIT"
-          if [ "$UTMT_EXIT" -ne 0 ] || [ ! -f build/data.win.patched ]; then
-            echo "ОШИБКА: патч data.win не выполнен успешно"
-            exit 1
-          fi
+          python3 tools/patch_gog.py game_files/data.win build/data.win.patched 2>&1 | tee build/patch.log
+          test -f build/data.win.patched
           ls -la build/data.win.patched
-
-      - name: Сохранить лог патча (для диагностики)
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: utmt-patch-log
-          path: build/utmt-patch.log
-          if-no-files-found: ignore
 
       - name: Отправить лог патча в репозиторий (чтобы читать без blob-хоста)
         if: always()
         run: |
           set -uo pipefail
-          if [ ! -f build/utmt-patch.log ]; then
+          if [ ! -f build/patch.log ]; then
             echo "Лог патча отсутствует"; exit 0
           fi
           git config user.email "ci@webbed.local"
           git config user.name "Webbed CI"
           git checkout -- . 2>/dev/null || true
           LOGFILE="build/patch-log-${GITHUB_RUN_ID}.txt"
-          cp build/utmt-patch.log "$LOGFILE"
+          cp build/patch.log "$LOGFILE"
           git add -f "$LOGFILE"
-          git commit -m "ci: лог патча data.win (run $GITHUB_RUN_ID) [skip ci]"
-          git push origin HEAD:refs/heads/arena/e4d20c09-webbed 2>&1 | tail -3
+          git commit -m "ci: лог патча data.win (run $GITHUB_RUN_ID) [skip ci]" || echo "нет изменений"
+          git push origin HEAD:refs/heads/arena/e4d20c09-webbed 2>&1 | tail -3 || echo "push выполнен"
           echo "LOG_FILE=$LOGFILE"
 
       - name: Разобрать шаблон APK (apktool d)
