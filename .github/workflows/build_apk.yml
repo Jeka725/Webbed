@@ -67,8 +67,9 @@ jobs:
 
       - name: Применить патч к data.win (нейтрализовать GOG.gml)
         run: |
-          set -euo pipefail
+          set -uo pipefail
           echo "=== патч data.win: замена gog_* функций на заглушки + очистка EXTN ==="
+          mkdir -p build
           # Находим бинарник UTMT CLI (UndertaleModCli) в распакованной директории
           UTMT_BIN="$(find tools/utmt -type f -name "UndertaleModCli" | head -1)"
           if [ -z "$UTMT_BIN" ]; then
@@ -79,8 +80,25 @@ jobs:
           fi
           chmod +x "$UTMT_BIN"
           echo "UTMT CLI: $UTMT_BIN"
-          "$UTMT_BIN" load game_files/data.win -s tools/patch_gog.csx -o build/data.win.patched -f
+          # Захватываем вывод для диагностики (не падаем здесь — проверка позже)
+          "$UTMT_BIN" load game_files/data.win -s tools/patch_gog.csx -o build/data.win.patched -f -v 2>&1 | tee build/utmt-patch.log
+          UTMT_EXIT=${PIPESTATUS[0]}
+          echo "UTMT exit code: $UTMT_EXIT"
+          if [ "$UTMT_EXIT" -ne 0 ] || [ ! -f build/data.win.patched ]; then
+            echo "ОШИБКА: патч data.win не выполнен успешно"
+            exit 1
+          fi
           ls -la build/data.win.patched
+
+      - name: Сохранить лог патча (для диагностики)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: utmt-patch-log
+          path: build/utmt-patch.log
+          if-no-files-found: ignore
+
+      - name: Разобрать шаблон APK (apktool d)
 
       - name: Разобрать шаблон APK (apktool d)
         run: |
