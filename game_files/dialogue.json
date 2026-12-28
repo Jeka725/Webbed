@@ -1,0 +1,1738 @@
+{
+	"placeholder": [
+		{
+			"no_text": true,
+			"text": "",
+			"new_task": {
+				"id": "mandibles_quest_2",
+				"text": "Attach mandibles to Mech-Ant"
+			}
+		},
+		{
+			"no_text": true,
+			"text": "",
+			"new_task": {
+				"id": "escape_bower",
+				"text": "Escape the Sky Bower with your boyfriend"
+			}
+		},
+		"The developers would like to acknowledge the Jagera, Turrbul, and Gubbi Gubbi peoples as the traditional owners of the lands on which Webbed was produced.",
+		"<move> to move.",
+		"Hold <dance> to dance.",
+		"Hold <jump> to jump.",
+		"<aim> to aim your web, then hold <grapple> to grapple to a point.",
+		"<precise_aim> Toggle Precise Aim",
+		"Press <precise_aim> to toggle precise aim mode.",
+		"Aim at a point and hold <weave> to to start spinning a web.",
+		"Now aim at a second point and release <weave> to build a bridge.",
+		"<laser> to shoot lasers.",
+		"<aim> Move map cursor",
+		"<interact> Grip Board",
+		"<interact> Release Board",
+		"<aim> Move map cursor",
+		"<aim> Select     <uia> Toggle Sticker",
+		"<uia> Toggle Sticker",
+		"<uia> Select",
+		"<uib> Back",
+		"<pause> Pause",
+		"<jump> Fast Forward"
+	],
+	"area_under_construction": [
+		"Sorry, this area is still under construction.",
+		"Please come back later."
+	],
+	"bee_bd1": [
+		{
+			"text": "Hey little spider! I got a QUEST for ya!",
+			"script": "script_bee_bd1"
+		},
+		"The QUEEN is making a new PRINCESS to make a brand new hive!",
+		"To make a princess she needs royal jelly, and to make the jelly she needs POLLEN!",
+		"Only the best pollen - PINK ORCHID POLLEN! 20 Grains should do it.",
+		{
+			"text": "If you bring that up to Canopy's Peak, I bet she'd love ya! Come on!",
+			"new_task": {
+				"id": "pollen_quest",
+				"text": "Bring 20 pollen to the QUEEN"
+			}
+		}
+	],
+	"bee_bd3": [
+		"Oh, G'day there!",
+		"Are you on the quest for pollen too?",
+		"I hope we get enough. I can't wait to meet the new PRINCESS!",
+		"Sure is tiring flying all over this forest though.",
+		"You go on ahead without me. I'll catch up!"
+	],
+	"bee_bd4_1": [
+		"Hullo hullo! You're a weird lookin' bee aintcha?",
+		"Must have pretty good wings to have flown up to this branch though.",
+		{
+			"text": "Let's fly over this gap together! I wanna see your technique!",
+			"script": "script_bee_bd4"
+		}
+	],
+	"bee_bd4_2": [
+		"Well that sure is a weird way to fly!",
+		"Can't argue with results though...",
+		"You keep on doing your weird flying, and good luck with the POLLEN QUEST!"
+	],
+	"bee_bd5": [
+		{
+			"text": "Hmmm...",
+			"script": "script_bee_check_fruit_flies"
+		},
+		"You seen all these fruit flies buzzing about?",
+		"Prrreetty annoying...",
+		"I bet someone like you could catch 'em in your webs and eat 'em...",
+		"Just sayin'...",
+		"Wouldn't complain..."
+	],
+	"bee_bd5_no_flies": [
+		"Good job dealing with those pests, little spider.",
+		"Much more peaceful around here now."
+	],
+	"bee_bd7": [
+		"Oh hey again!",
+		"Glad to see you took me up on the POLLEN QUEST!",
+		"Canopy's peak is just a bit further this way.",
+		"I hope you get the 20 we need! The QUEEN is waiting!"
+	],
+	"bee_bd8": [
+		"Look it's the little spider!",
+		"I heard you've been helping out with the POLLEN QUEST!",
+		"If you've got your 20 grains, go on in.",
+		"The QUEEN awaits!"
+	],
+	"bee_queen_1": [
+		"Welcome to my hive, little spider.",
+		"I've heard so much about you!",
+		{
+			"text": "Have you brought the pollen for the Princess' royal jelly?",
+			"script": "script_bee_queen_completed"
+		},
+		"Ah... not quite, dear spider.",
+		"Don't worry, I'm sure there are more orchids out there.",
+		"Come back when you've found 20, okay deary?"
+	],
+	"bee_queen_2": [
+		{
+			"text": "",
+			"no_text": true,
+			"script": "script_check_pollen"
+		},
+		{
+			"skip_if_not": "all_pollen_collected",
+			"skip_if": "crown_awarded",
+			"text": "Oh my! Look at all the pollen you've collected!"
+		},
+		{
+			"skip_if_not": "all_pollen_collected",
+			"skip_if": "crown_awarded",
+			"text": "Such a bounty must be properly rewarded."
+		},
+		{
+			"skip_if_not": "all_pollen_collected",
+			"skip_if": "crown_awarded",
+			"text": "Perhaps you should be considered a princess in your own right."
+		},
+		{
+			"skip_if_not": "all_pollen_collected",
+			"skip_if": "crown_awarded",
+			"text": "Take this, princess spider."
+		},
+		{
+			"skip_if_not": "all_pollen_collected",
+			"skip_if": "crown_awarded",
+			"text": "You've more than earned it.",
+			"script": "script_get_crown"
+		},
+		{
+			"skip_if_not": "all_pollen_collected",
+			"skip_if": "crown_awarded",
+			"text": "Now wait here a moment, while we prepare the royal jelly for my daughter.",
+			"affirm_variable": "crown_awarded"
+		},
+		{
+			"skip_if": "all_pollen_collected",
+			"text": "Oh yes! This shall make a powerful jelly."
+		},
+		{
+			"skip_if": "all_pollen_collected",
+			"text": "The new Princess will be magnificent!"
+		},
+		{
+			"skip_if": "all_pollen_collected",
+			"text": "Wait here a moment while we prepare her."
+		},
+		{
+			"text": "I am sure she would love to meet you.",
+			"script": "script_princess_arrival",
+			"complete_task": "pollen_quest",
+			"next_dialogue": "bee_queen_3"
+		}
+	],
+	"bee_queen_3": [
+		{
+			"skip_if": "crown_awarded",
+			"text": "Hello again, dear spider.",
+			"script": "script_check_pollen"
+		},
+		{
+			"skip_if_not": "crown_awarded",
+			"text": "Hello again, princess spider.",
+			"script": "script_check_pollen"
+		},
+		"I did not expect to see you back here.",
+		"I hope my daughter has been treating you well.",
+		{
+			"skip_if_not": "all_pollen_collected",
+			"skip_if": "crown_awarded",
+			"text": "Oh my! Look at all the pollen you've collected!"
+		},
+		{
+			"skip_if_not": "all_pollen_collected",
+			"skip_if": "crown_awarded",
+			"text": "Such a bounty must be properly rewarded."
+		},
+		{
+			"skip_if_not": "all_pollen_collected",
+			"skip_if": "crown_awarded",
+			"text": "Perhaps you should be considered a princess in your own right."
+		},
+		{
+			"skip_if_not": "all_pollen_collected",
+			"skip_if": "crown_awarded",
+			"text": "Take this, princess spider."
+		},
+		{
+			"skip_if_not": "all_pollen_collected",
+			"skip_if": "crown_awarded",
+			"text": "You've more than earned it.",
+			"script": "script_get_crown"
+		},
+		{
+			"skip_if_not": "all_pollen_collected",
+			"skip_if": "crown_awarded",
+			"text": "Now then...",
+			"affirm_variable": "crown_awarded"
+		},
+		{
+			"text": "Did you need a lift back to your tree?",
+			"yesno": true,
+			"script": "script_check_lift_home"
+		},
+		"Well please feel free to stay as long as you like"
+	],
+	"bee_queen_send_home": [
+		"Wait one moment deary.",
+		{
+			"text": "The princess is on her way to pick you up",
+			"script": "script_bee_princess_go_outside",
+			"next_dialogue": "bee_queen_3"
+		}
+	],
+	"bee_princess_1": [
+		"BEEHOLD!",
+		{
+			"text": "Your PRINCESS has arrived!",
+			"script": "script_target_other_bee"
+		},
+		{
+			"text": "She's so beautiful!",
+			"script": "script_target_other_bee"
+		},
+		{
+			"text": "Such powerful wings!",
+			"script": "script_target_princess_bee"
+		},
+		"Thank you all for your hard labour, preparing my royal jelly.",
+		"Dear spider, my mother told me of your predicament as I lay in my cell.",
+		"You're planning a rescue mission to a magic island in the sky?",
+		"I can think of no greater adventure with which to stretch my new wings!",
+		{
+			"text": "Come with me. I will take you home and help prepare for our voyage.",
+			"script": "script_bee_princess_go_outside",
+			"complete_task": "get_bees_help"
+		}
+	],
+	"bee_princess_hub_1": [
+		"So this is the balloon that's supposed to take us to the magic island in the sky?",
+		"It'll never make it in this condition!",
+		{
+			"text": "Let me fix that up for you!",
+			"script": "script_patch_balloon",
+			"next_dialogue": "bee_princess_hub_2"
+		}
+	],
+	"bee_princess_hub_2": [
+		"Ta Da!",
+		{
+			"text": "We shouldn't have any problems now. These wax patches are completely airtight!",
+			"next_dialogue": "bee_princess_hub_3"
+		}
+	],
+	"bee_princess_hub_3": [
+		"I'm ready when you are little spider!",
+		"Can't wait for our big adventure!"
+	],
+	"bee_princess_successful_launch": [
+		"Yes! Now this is what I call an adventure!",
+		"Hold on tight, little spider!",
+		"But don't worry, I'll catch you if you fall!"
+	],
+	"bee_princess_storm": [
+		"The wind is really picking up now!",
+		"I feel so alive!"
+	],
+	"bee_princess_at_bower": [
+		"This is it! The Sky Bower!",
+		"The airship won't be able to make it any further with this storm raging.",
+		"You'll have to continue without us.",
+		"Go! Find your love!",
+		{
+			"text": "We'll meet you on the other side!",
+			"next_dialogue": "bee_princess_at_bower_2",
+			"new_task": {
+				"id": "find_boyfriend",
+				"text": "Find your boyfriend in the Sky Bower"
+			}
+		}
+	],
+	"bee_princess_at_bower_2": [
+		"Go! Find your love!",
+		"We'll meet you on the other side!"
+	],
+	"bee_princess_finale_1": [
+		{
+			"text": "Little spider! You made it!",
+			"script": "script_finale_boyfriend_greeting"
+		},
+		{
+			"text": "And you've rescued your boyfriend!",
+			"complete_task": "escape_bower"
+		},
+		"We're almost ready to go home.",
+		{
+			"text": "Vlad is just bringing the airship around now.",
+			"script": "script_finale_move_bee_1"
+		},
+		{
+			"text": "Wait...",
+			"script": "script_finale_move_bee_2"
+		},
+		{
+			"text": "He's coming! Watch out!",
+			"script": "script_finale_kidnap"
+		}
+	],
+	"bee_princess_finale_2": [
+		"Oh, he is NOT getting away with that again!",
+		"Hold on little spider!",
+		{
+			"text": "We're going to catch this bird!",
+			"new_task": {
+				"id": "defeat_bird",
+				"text": "Defeat the Bowerbird"
+			}
+		}
+	],
+	"bee_sign_50": [
+		"Canopy's Peak 5,000cm"
+	],
+	"bee_sign_47": [
+		"Canopy's Peak 4,700cm"
+	],
+	"bee_sign_42": [
+		"Canopy's Peak 4,200cm"
+	],
+	"bee_sign_36": [
+		"Canopy's Peak 3,600cm"
+	],
+	"bee_sign_35": [
+		"Canopy's Peak 3,500cm"
+	],
+	"bee_sign_23": [
+		"Canopy's Peak 2,350cm"
+	],
+	"bee_sign_22": [
+		"Canopy's Peak 2,200cm"
+	],
+	"bee_sign_19": [
+		"Canopy's Peak 1,950cm"
+	],
+	"bee_sign_18": [
+		"Canopy's Peak 1,800cm"
+	],
+	"bee_sign_12": [
+		"Canopy's Peak 1,200cm"
+	],
+	"bee_sign_5": [
+		"Canopy's Peak 500cm"
+	],
+	"sign_forge": [
+		"Forge"
+	],
+	"sign_pipes": [
+		"Pipeworks"
+	],
+	"sign_propellant_pump": [
+		"Propellant Pump"
+	],
+	"sign_water_pump": [
+		"Water Pump"
+	],
+	"sign_pump_power": [
+		"Pump Power Station"
+	],
+	"sign_housing": [
+		"Living Quarters"
+	],
+	"sign_engineering": [
+		"Engineering"
+	],
+	"sign_landslide": [
+		"Warning: Landslides"
+	],
+	"demo_fly_lord": [
+		"Behold, predator! I am The Fly Lord!",
+		"Your fangs are too small to devour me!",
+		"If my kin don't sit well in your stomach, come speak with me again.",
+		{
+			"text": "We'll see what we can do about that...",
+			"next_dialogue": "demo_fly_lord_2"
+		}
+	],
+	"demo_fly_lord_2": [
+		{
+			"text": "How many little flies you got in that tum, predator?",
+			"script": "script_demo_check_flies"
+		},
+		"None? Well colour me surprised!",
+		"If you end up with any prisoners in there, come on back okay?"
+	],
+	"demo_fly_lord_3": [
+		{
+			"text": "Well... not for long!",
+			"script": "script_demo_free_flies"
+		},
+		"Haha! Fly free friends!",
+		{
+			"text": " Fly free!",
+			"next_dialogue": "demo_fly_lord_2"
+		}
+	],
+	"fly_lord_intro": [
+		"Behold, predator! I am The Fly Lord!",
+		"Your fangs are too small to devour me!",
+		"If my kin don't sit well in your stomach, come pay me a visit.",
+		{
+			"text": "We'll see what we can do about that...",
+			"next_dialogue": "fly_lord_check"
+		}
+	],
+	"fly_lord_check": [
+		{
+			"text": "",
+			"no_text": true,
+			"script": "script_check_fly_lord"
+		}
+	],
+	"fly_lord_never_eaten_a_fly": [
+		"What? You haven't eaten even a single fly?",
+		"Well, perhaps I judged you too harshly.",
+		{
+			"text": "Be on your way, spider. And stay away from temptation.",
+			"next_dialogue": "fly_lord_check",
+			"affirm_variable": "fly_lord_friend"
+		}
+	],
+	"fly_lord_friend": [
+		"Greetings, spider.",
+		{
+			"text": "I appreciate your visit, and your continued virtue.",
+			"next_dialogue": "fly_lord_check"
+		}
+	],
+	"fly_lord_betrayed": [
+		"Oh... How tragically predictable.",
+		"You just couldn't help yourself, could you?",
+		"I'll free you of your burden of course.",
+		{
+			"text": "But know this, spider: I am disappointed in you.",
+			"script": "script_free_flies",
+			"next_dialogue": "fly_lord_check"
+		}
+	],
+	"fly_lord_eaten_some_flies": [
+		"Well if it isn't the mighty predator.",
+		"Feeling a little full?",
+		{
+			"text": "Let's see if we can't free some of those you've imprisoned.",
+			"script": "script_free_flies"
+		},
+		"Haha! Fly my friends!",
+		{
+			"text": "Fly free!",
+			"next_dialogue": "fly_lord_check"
+		}
+	],
+	"fly_lord_no_flies_to_free": [
+		"Begone, predator!",
+		{
+			"text": "There's nothing for you to eat here.",
+			"next_dialogue": "fly_lord_check"
+		}
+	],
+	"fly_lord_curse": [
+		"You...",
+		"You monster!",
+		"You ate every last one of them!",
+		"I curse you, predator!",
+		{
+			"text": "You shall know the pain of the fly!",
+			"next_dialogue": "fly_lord_check",
+			"affirm_variable": "fly_lord_cursed",
+			"script": "script_fly_curse"
+		}
+	],
+	"demo_end": [
+		"Hey, Thanks for playing this demo!",
+		"You're welcome to keep playing as long as you like.",
+		"But if you enjoyed it, make sure to add the game to your Steam wishlist!",
+		"You can go straight to the Steam page from the main menu (<pause>)"
+	],
+	"ant_mark_1": [
+		"Greetings Comrade spider!",
+		"I hear you've got some problems that could use an ant solution.",
+		"We'd love to help out, but we're still recovering from the latest fire ant raid.",
+		"The workers could really use some extra help down there, if you've got time.",
+		"Speak with Comrade Carl in the Mech-Ant chamber.",
+		{
+			"text": "She'll be able to give you some work.",
+			"next_dialogue": "ant_mark_2",
+			"new_task": {
+				"id": "talk_to_carl",
+				"text": "Talk to Comrade Carl in the Mech-Ant chamber"
+			},
+			"affirm_variable": "met_mark"
+		}
+	],
+	"ant_mark_2": [
+		"We appreciate you coming by. Volunteers are always welcome!"
+	],
+	"ant_mark_after_mechant": [
+		"Well well, if it isn't the brand new Engineer!",
+		"We appreciate the assist.",
+		"The team has already arrived to work on that problem of yours.",
+		"Go see Lead Engineer Vlad, up by the baloon."
+	],
+	"ant_mark_after_mechant_beetle_entrance": [
+		"Oh! Greetings Comrade!",
+		"I'm not sure how you snuck by me before...",
+		"But we appreciate the assist!",
+		"We've sent a team up ahead to work on that problem of yours.",
+		{
+			"text": "Go see Lead Engineer Vlad, up by the baloon.",
+			"affirm_variable": "met_mark",
+			"next_dialogue": "ant_mark_after_mechant"
+		}
+	],
+	"ant_mark_after_carl_beetle_entrance": [
+		"Oh! Greetings Comrade!",
+		"I'm not sure how you snuck by me before...",
+		"But don't be gone too long!",
+		{
+			"text": "The colony still needs help finishing the Mech-Ant!",
+			"affirm_variable": "met_mark",
+			"next_dialogue": "ant_mark_2"
+		}
+	],
+	"ant_mark_after_carl": [
+		"Hey Comrade!",
+		"Don't be gone too long!",
+		{
+			"text": "The colony still needs help finishing the Mech-Ant!",
+			"next_dialogue": "ant_mark_2"
+		}
+	],
+	"ant_clumsy_intro": [
+		{
+			"skip_if": "met_carl",
+			"text": "Oh dear!"
+		},
+		{
+			"skip_if": "met_carl",
+			"text": "That was quite the fall we had!"
+		},
+		{
+			"skip_if": "met_carl",
+			"text": "Things are a bit crazy around the nest right now."
+		},
+		{
+			"skip_if": "met_carl",
+			"text": "We'd love you're help, if you're willing!"
+		},
+		{
+			"skip_if": "met_carl",
+			"text": "Go see Comrade Carl in the Mech-Ant chamber."
+		},
+		{
+			"skip_if": "met_carl",
+			"text": "She'll know what to do.",
+			"new_task": {
+				"id": "talk_to_carl",
+				"text": "Talk to Comrade Carl in the Mech-Ant chamber."
+			}
+		},
+		{
+			"skip_if_not": "met_carl",
+			"text": "Ouch!"
+		},
+		{
+			"skip_if_not": "met_carl",
+			"text": "This mudslide is getting dangerous!"
+		},
+		{
+			"skip_if_not": "met_carl",
+			"text": "I was trying to repair this power station to open up access to the pumps."
+		},
+		{
+			"skip_if_not": "met_carl",
+			"text": "But I slipped and fell!"
+		},
+		{
+			"skip_if_not": "met_carl",
+			"text": "Could you lend me a mandible?"
+		},
+		{
+			"no_text": true,
+			"text": "",
+			"next_dialogue": "ant_clumsy_2"
+		}
+	],
+	"ant_clumsy_2": [
+		{
+			"skip_if": "rescued_clumsy_ant",
+			"text": "Think you could give me a lift out of this ditch?"
+		},
+		{
+			"skip_if_not": "rescued_clumsy_ant",
+			"text": "Thanks for helping me out!"
+		},
+		{
+			"skip_if_not": "rescued_clumsy_ant",
+			"text": "You're a true friend."
+		},
+		{
+			"skip_if_not": "rescued_clumsy_ant",
+			"skip_if": "saveVariable_Ants10Doors",
+			"text": "Now I just need to find a way to fix this gearbox..."
+		}
+	],
+	"ant_elevator_foreman": [
+		"You here to help with the elevator?",
+		"It's been broken down since the attack, but I can't reach the part we need to fix it.",
+		"If you can get me the brass cog from the other side of this chamber",
+		"we should be able to get it running.",
+		{
+			"text": "Without that elevator, we're stuck up here.",
+			"next_dialogue": "ant_elevator_foreman_2",
+			"new_task": {
+				"id": "elevator_quest",
+				"text": "Fix the elevator with a brass cog"
+			}
+		}
+	],
+	"ant_elevator_foreman_2": [
+		"There's no way down from here without that elevator."
+	],
+	"ant_elevator_delivered": [
+		{
+			"text": "Thanks Comrade. I'll deliver the cog back to the main shaft.",
+			"skip_if": "evevator_fixed"
+		},
+		{
+			"text": "Just pop it into the gearbox and we should be good.",
+			"skip_if": "evevator_fixed"
+		},
+		{
+			"text": "Thanks again for fixing the elevator!",
+			"skip_if_not": "evevator_fixed"
+		}
+	],
+	"ant_drawbridge_soldier": [
+		{
+			"skip_if_not": "ant_drawbridge_repaired",
+			"text": "Oh, you fixed the drawbridge already?",
+			"jump_to_dialogue": "ant_drawbridge_soldier_2"
+		},
+		"Oh, thank goodness you're here!",
+		"The fire ants hit this place pretty hard.",
+		"Luckily this drawbridge kept them out of the living quarters.",
+		"But they damaged the control mechanism, and now I'm stuck on the wrong side.",
+		{
+			"text": "Could you help me repair it?",
+			"next_dialogue": "ant_drawbridge_soldier_2"
+		}
+	],
+	"ant_drawbridge_soldier_2": [
+		{
+			"skip_if": "ant_drawbridge_repaired",
+			"text": "Could you help me repair the drawbridge?"
+		},
+		{
+			"skip_if_not": "ant_drawbridge_repaired",
+			"text": "Outstanding work!"
+		},
+		{
+			"skip_if_not": "ant_drawbridge_repaired",
+			"text": "Now that the rest of the colony can get through, we can start fixing this place up."
+		}
+	],
+	"ant_water_1": [
+		{
+			"skip_if_not": "SaveVariable_Ants9Water",
+			"text": "",
+			"jump_to_dialogue": "ant_water_2",
+			"no_text": true
+		},
+		"G'day Comrade!",
+		"Everyone here is getting really thirsty from all the hard work they've been doing.",
+		{
+			"text": "Do you think you could turn the water back on so we can have a drink?",
+			"next_dialogue": "ant_water_2"
+		}
+	],
+	"ant_water_2": [
+		{
+			"skip_if": "SaveVariable_Ants9Water",
+			"text": "Have you been down to the water pump yet?"
+		},
+		{
+			"skip_if_not": "SaveVariable_Ants9Water",
+			"text": "Many thanks Comrade! The ants around these chambers are now comfortably hydrated!"
+		}
+	],
+	"ant_nurse_1": [
+		"Oh, um, hello Comrade...",
+		"I'm sorry if I seem distracted, its just...",
+		"It appears that a few larvae have gone missing in the chaos.",
+		"The fire ants have spread us thin and we don't have the antpower to search for them.",
+		{
+			"text": "Would you keep an eye out for any that might be hidden about the nest?",
+			"script": "script_check_ant_larvae",
+			"new_task": {
+				"id": "ant_larvae",
+				"text": "Return the ant larvae to the nursury",
+				"counter_total": 18
+			}
+		},
+		{
+			"skip_if_not": "ant_larvae_returned",
+			"text": "Oh you found some already?"
+		},
+		{
+			"skip_if_not": "ant_larvae_returned",
+			"text": "That's excellent!"
+		},
+		{
+			"text": "",
+			"no_text": true,
+			"next_dialogue": "ant_nurse_2"
+		}
+	],
+	"ant_nurse_2": [
+		"Hello again Comrade.",
+		{
+			"text": "Have you found any of the missing larvae?",
+			"script": "script_check_ant_larvae"
+		},
+		{
+			"skip_if": "ant_larvae_just_returned",
+			"text": "Oh... well..."
+		},
+		{
+			"skip_if_not": "ant_larvae_just_returned",
+			"text": "Oh thank you, Comrade!"
+		},
+		{
+			"skip_if_not": "ant_larvae_just_returned",
+			"text": "Unfortunately, there are still more out there."
+		},
+		"Please keep looking. They could be anywhere.",
+		"Those fire ants are pretty sneaky with their hidden chambers."
+	],
+	"ant_nurse_3": [
+		"Thats... That's all the larvae!",
+		"Spectacular!",
+		"We are so greatful for your help!",
+		{
+			"text": "These larvae will grow safely in the nest, despite the best attempts of the fire ants.",
+			"script": "script_ant_larvae_reward",
+			"next_dialogue": "ant_nurse_4"
+		}
+	],
+	"ant_nurse_4": [
+		"These larvae will soon grow into big, strong ants!",
+		"The colony owes you a great debt."
+	],
+	"ant_mechant_foreman": [
+		{
+			"text": "Greetings Comrade! Did Comrade Mark recruit you from the surface?",
+			"complete_task": "talk_to_carl",
+			"affirm_variable": "met_carl"
+		},
+		{
+			"text": "Fantastic!",
+			"skip_if_not": "met_mark"
+		},
+		{
+			"text": "No? Well, it's good to have you anyway!",
+			"skip_if": "met_mark"
+		},
+		"There's tonnes of work to do to finish the Mech-Ant!",
+		"Let's see...",
+		{
+			"text": "The mandibles need a final heat treatment up in the forge room...",
+			"new_task": {
+				"id": "mandibles_quest_1",
+				"text": "Put the mandibles through the forge"
+			}
+		},
+		{
+			"text": "But to turn that back on we need to patch up the pipeworks.",
+			"new_task": {
+				"id": "propellant_quest",
+				"text": "Reconnect the propellant pipes"
+			},
+			"script": "script_check_pipes_quests"
+		},
+		{
+			"text": "We'll need that to supply the Mech-Ant too...",
+			"new_task": {
+				"id": "water_quest",
+				"text": "Reconnect the water pipes"
+			},
+			"script": "script_check_pipes_quests"
+		},
+		"Oh, and it still needs 3 more legs to be attached!",
+		{
+			"text": "I think we're waiting on deliveries for 2 of them from engineering.",
+			"new_task": {
+				"id": "legs_quest",
+				"text": "Connect Mech-Ant legs",
+				"counter_total": 3
+			}
+		},
+		"Well what are you waiting for, Comrade?",
+		{
+			"text": "Get to it!",
+			"next_dialogue": "ant_mechant_foreman_2"
+		}
+	],
+	"ant_mechant_foreman_2": [
+		"I've given you a whole list of tasks already!",
+		"What are you standing around for?"
+	],
+	"ant_mechant_foreman_ready_to_go": [
+		"HEY!",
+		"Looking good, Comrade!",
+		{
+			"text": "Get over here and let's have a talk!",
+			"next_dialogue": "ant_mechant_foreman_mechant_leaving",
+			"script": "script_next_dialogue_important"
+		}
+	],
+	"ant_mechant_foreman_mechant_leaving": [
+		"Hold up a second, Comrade.",
+		{
+			"text": "The platoon is moving out!",
+			"script": "script_mechant_leaving_cinematic"
+		}
+	],
+	"ant_mechant_foreman_reward": [
+		"Wow! What a beautiful display!",
+		"Comrade spider, we're making you an honorary member of the engineering corps for your service today!",
+		"And I've sent a workforce ahead to help out with your mission on the surface.",
+		"They'll have that balloon up and flying before you know it!",
+		{
+			"text": "Dismissed!",
+			"next_dialogue": "ant_mechant_foreman_done",
+			"script": "script_send_ants_to_tree",
+			"complete_task": "get_ants_help"
+		}
+	],
+	"ant_mechant_foreman_done": [
+		"Our workers are waiting for you at Moth's tree."
+	],
+	"ant_mandibles_hot": [
+		"Oi! Watch where you're moving that!",
+		"That's still way too hot for me to deliver.",
+		{
+			"skip_if_not": "SaveVariable_Ants9Water",
+			"text": "Go quench it in the vat over there."
+		},
+		{
+			"skip_if": "SaveVariable_Ants9Water",
+			"text": "You'll have to go reconnect the water supply so we can get a good quench in here."
+		}
+	],
+	"ant_forge": [
+		"G'day, Comrade!",
+		{
+			"skip_if": "Ants11_AcidFlow",
+			"text": "The fuel lines are running dry right now."
+		},
+		{
+			"skip_if": "Ants11_AcidFlow",
+			"text": "You'll have to get the pumps reconnected before we can do any heat treatment."
+		},
+		{
+			"skip_if": "Ants11_AcidFlow",
+			"text": "Head over to the pipeworks."
+		},
+		{
+			"skip_if_not": "Ants11_AcidFlow",
+			"text": "The oven's all heated up for us."
+		},
+		{
+			"skip_if_not": "Ants11_AcidFlow",
+			"text": "Can you lend us a web to send these mandibles through the forge?"
+		}
+	],
+	"ant_mechant_leg_incomplete": [
+		"Oh, sorry!",
+		"That leg isn't complete yet.",
+		"You'll have to attach the thigh to the shin up there before I can deliver it."
+	],
+	"ant_airship_mechanic_1": [
+		"Hey fellow engineer!",
+		"I'm Vlad, your airship mechanic!",
+		"We're almost ready for the trip of a lifetime!",
+		{
+			"text": "Here, take these blueprints. We've got lots to do!",
+			"script": "script_get_blueprints",
+			"next_dialogue": "ant_airship_mechanic_2"
+		}
+	],
+	"ant_airship_mechanic_2": [
+		{
+			"text": "",
+			"no_text": true,
+			"script": "script_check_airship_assembly"
+		},
+		"Here's the rest of our preflight checklist:",
+		{
+			"text": " - Find a way to patch up the balloon.",
+			"skip_if": "princess_returned_home"
+		},
+		{
+			"text": "I heard the bees to the East might be able to help with that.",
+			"skip_if": "princess_returned_home"
+		},
+		{
+			"text": " - Talk to the princess about sealing up the balloon.",
+			"skip_if_not": "princess_returned_home",
+			"skip_if": "balloon_sealed"
+		},
+		{
+			"text": " - Find a fuel source. Some good, concentrated dung would work.",
+			"skip_if": "beetles_done"
+		},
+		{
+			"text": "See if you can find some to the West.",
+			"skip_if": "beetles_done"
+		},
+		{
+			"text": " - Attach engine immediately below the mouth of the balloon.",
+			"skip_if": "airship_engine_in_place"
+		},
+		{
+			"text": " - Load a ball of dung into the engine.",
+			"skip_if_not": "beetles_done",
+			"skip_if": "loaded_in_fuel"
+		},
+		{
+			"text": " - Firmly secure pilot platform to balloon.",
+			"skip_if": "airship_platform_in_place"
+		},
+		{
+			"text": "Just follow the blueprints, and come see me when it's all together.",
+			"skip_if_not": "all_airship_parts_done"
+		},
+		"Oh, and if you run into any trouble, just shoot the work bell and we'll reset everything for you!"
+	],
+	"ant_airship_mechanic_3": [
+		{
+			"text": "",
+			"no_text": true,
+			"script": "script_check_airship_assembly"
+		},
+		"Looks like the airship is ready to launch!",
+		{
+			"text": "Are you ready to head out? It might be a while before we can return.",
+			"script": "script_launch_airship",
+			"yesno": true
+		},
+		"No worries. Come see me again when you're ready."
+	],
+	"ant_airship_mechanic_launch": [
+		"Alright Comrade.",
+		"Engine ignition in Three...",
+		"Two...",
+		{
+			"text": "One!",
+			"script": "script_ignite_airship_engine"
+		}
+	],
+	"ant_airship_mechanic_failed_launch": [
+		"Huh... that launch didn't quite work as expected...",
+		"Maybe something wasn't tied up quite right?",
+		{
+			"text": "Don't worry! We can try again!",
+			"next_dialogue": "ant_airship_mechanic_2"
+		}
+	],
+	"ant_airship_mechanic_successful_launch": [
+		"Engine nominal, airspeed increasing!",
+		"This is it! We're flying!"
+	],
+	"ant_airship_mechanic_storm": [
+		"Woah! This storm was NOT on our forecast!",
+		"But the ship is still holding... barely..."
+	],
+	"ant_airship_mechanic_at_bower": [
+		"You stay safe, Comrade.",
+		"We'll keep the engine running for you."
+	],
+	"ant_airship_mechanic_finale_1": [
+		"Sorry we're late, Comrade!",
+		{
+			"text": "Just picked up a little help on the way!",
+			"script": "script_target_male_beetle"
+		},
+		{
+			"text": "Hey neighbour!",
+			"script": "script_target_soldier_ant"
+		},
+		"Mech-Ant 1 reporting for duty!",
+		{
+			"text": "This beast doesn't stand a chance!",
+			"script": "script_target_foremant"
+		},
+		"We're coming in close now!",
+		"You'll have to pull the Mech-Ant onto the bird's back with your webs!",
+		"Let's do this!"
+	],
+	"mechant_pilot_finale_drop": [
+		"I'm in position, get clear!",
+		"Detaching Mech-Ant...",
+		"Now!"
+	],
+	"mechant_pilot_grappling_bird": [
+		"We did it! The beast is grounded!",
+		{
+			"text": "What should we do with him now, Comrade?",
+			"script": "script_finale_summon_moth"
+		},
+		"We send him away!",
+		"You hear me, bird?",
+		"You've burnt all your bridges here.",
+		"The bugs of this bush will not put up with you eating and kidnapping their friends!",
+		"And now we have the means to defend ourselves.",
+		"You need to find a new land to call home.",
+		"Maybe somewhere far away from here with more birds like you.",
+		"Maybe somewhere you can finally find a friend...",
+		"But you leave now!",
+		{
+			"text": "Before I change my mind...",
+			"script": "script_finale_bird_leaves"
+		}
+	],
+	"moth_finale_to_spider": [
+		"Oh my... that was scary!",
+		"I wasn't sure I'd be able to talk to him, but I did it!",
+		"Thank you, buddy.",
+		"And thank you too, buddy's boyfriend!",
+		"Your brave actions gave me the courage to finally stand up to that menace!",
+		{
+			"text": "Our home is a little bit safer today, thanks to you.",
+			"script": "script_complete_story"
+		}
+	],
+	"ant_bark_1": [
+		"G'day Comrade!"
+	],
+	"ant_bark_2": [
+		"Work has been tough since the fire ants raided."
+	],
+	"ant_bark_3": [
+		"Comrade Freddy is the oldest ant in the nest!",
+		"She's an ANTique!"
+	],
+	"ant_bark_4": [
+		"Gotta keep moving!"
+	],
+	"ant_bark_5": [
+		"Have you seen the Mech-Ant?",
+		"It's quite a marvel!"
+	],
+	"ant_bark_6": [
+		"G'day!"
+	],
+	"ant_bark_7": [
+		"Can't talk right now, sorry!"
+	],
+	"ant_bark_8": [
+		"I don't like leaving the nest.",
+		"I'm not very independANT"
+	],
+	"ant_soldier_1": [
+		"Reporting for duty!"
+	],
+	"ant_soldier_2": [
+		"We're going to show those fire ants!"
+	],
+	"ant_soldier_3": [
+		"Ready to serve!"
+	],
+	"ant_soldier_pilot": [
+		"Thanks for helping with the assembly.",
+		"I'm still going through the checklist in here!"
+	],
+	"moth_intro": [
+		{
+			"text": "",
+			"no_text": true,
+			"script": "start_no_save_zone"
+		},
+		"Hey buddy...",
+		"I'm so sorry. I saw what happened to your boyfriend.",
+		"That big mean bird has been menacing the land below its Sky Bower for years.",
+		"It devoured many of my siblings... but I think it has something else in mind for your beau.",
+		"The bird loves to collect blue gems, you see.",
+		"And that love of yours is the shiniest blue I've ever seen!",
+		{
+			"text": "Hmm... Come by my old nest, little buddy. I may have an idea!",
+			"script": "script_moth_intro"
+		}
+	],
+	"moth_intro_2": [
+		"Okay, so this big ball of silk may not look like much, but it was my home for a time.",
+		"The ants below have approached me with reckless plans to turn it into a \"heated air ship\" as part of their defence effort.",
+		"I've not let them try it so far, but perhaps a little recklessness is what we need right now.",
+		{
+			"text": "If you helped them build this ship, it could take you to the Sky Bower above to rescue your boyfriend!",
+			"new_task": {
+				"id": "get_ants_help",
+				"text": "Get help from the ants"
+			}
+		},
+		{
+			"text": "You'll need some fuel too of course. I'd look to the dung beetles on the hill for that.",
+			"new_task": {
+				"id": "find_fuel",
+				"text": "Find some fuel"
+			}
+		},
+		{
+			"text": "And naturally a guide is important for any adventure! Perhaps a bee? Nobody knows these skies better than them!",
+			"new_task": {
+				"id": "get_bees_help",
+				"text": "Befriend a guide"
+			}
+		},
+		"Yes!",
+		"This is a good plan!!",
+		"Go on, little buddy, there's no time to waste!",
+		{
+			"text": "Get out there! Make some friends, and save your love!",
+			"next_dialogue": "moth_intro_summary",
+			"affirm_variable": "moth_intro_done",
+			"script": "end_no_save_zone"
+		}
+	],
+	"moth_intro_summary": [
+		"Go on, little buddy, there's no time to waste!"
+	],
+	"moth_bees": [
+		"I see you've befriended a royal from Canopy's Peak!",
+		"I expected the bees would be interested in your rescue effort.",
+		"They've always fancied adventures through the sky.",
+		"Maybe this new princess will drive out the bird and build her hive over that horrible Sky Bower!",
+		{
+			"text": "That would be a happy day indeed!",
+			"affirm_variable": "moth_bees_done"
+		}
+	],
+	"moth_ants": [
+		"Hi Buddy! These ants showed up just ahead of you.",
+		"Made quick work of the tree!",
+		"They've been badgering me with these designs for ages, but I've not had the courage to let them try it.",
+		{
+			"text": "I'm glad you're helping each other though. Their plans seem solid... even if they're too bold for me!",
+			"affirm_variable": "moth_ants_done"
+		}
+	],
+	"moth_beetles": [
+		"Wow! What a dramatic entrance!",
+		"Looks like I have another new friend to share this tree with.",
+		"He doesn't seem to be leaving anytime soon.",
+		"And you have all the fuel you'd ever need to go save your boyfriend!",
+		{
+			"text": "This day is looking up for us, hey buddy?",
+			"affirm_variable": "moth_beetles_done"
+		}
+	],
+	"moth_departure": [
+		"Well buddy, it looks like you've got all you need to head out now.",
+		"I wish you and your boyfriend a swift reunion!",
+		{
+			"text": "Good luck!",
+			"next_dialogue": "moth_departure_2"
+		}
+	],
+	"moth_departure_2": [
+		"Good luck on your journey!",
+		"I wish you and your boyfriend a swift reunion!"
+	],
+	"orb_weaver_1": [
+		"!!!",
+		"You found one of my webs!",
+		"Bet you can't find my next one!",
+		{
+			"text": "Later!",
+			"script": "script_found_golden_orb_weaver",
+			"new_task": {
+				"id": "golden_webs",
+				"text": "Find all the golden webs",
+				"counter_total": 4
+			},
+			"increment_task": "golden_webs"
+		}
+	],
+	"orb_weaver_2": [
+		"You again?",
+		"I better get better at hiding these!",
+		{
+			"text": "No way you'll find my next one!",
+			"script": "script_found_golden_orb_weaver",
+			"increment_task": "golden_webs"
+		}
+	],
+	"orb_weaver_3": [
+		"No way!",
+		"You found me again!",
+		"You must have great eyesight!",
+		{
+			"text": "I'll have to put my all into the next spot.",
+			"script": "script_found_golden_orb_weaver",
+			"increment_task": "golden_webs"
+		}
+	],
+	"orb_weaver_4": [
+		"Wow, okay, I give up!",
+		"You're obviously going to find me wherever I hide!",
+		"Here, take your prize.",
+		{
+			"text": "Congratulations, hide and seek champion!",
+			"script": "script_found_golden_orb_weaver",
+			"next_dialogue": "orb_weaver_5",
+			"increment_task": "golden_webs",
+			"complete_task": "golden_webs"
+		}
+	],
+	"orb_weaver_5": [
+		"Congratulations, hide and seek champion!"
+	],
+	"wolf_none_intro": [
+		"Oh gosh! Have you seen any little spiders around here?",
+		"My babies got startled when that big bird flew by and they've scattered all over the bush!",
+		"Please, if you find any, bring them back to me!",
+		{
+			"text": "They're too young to be off on their own.",
+			"new_task": {
+				"id": "baby_spiders",
+				"text": "Return the wolf spider's babies",
+				"counter_total": 40
+			}
+		}
+	],
+	"wolf_some_intro": [
+		"My babies!",
+		"Oh thank you so much!",
+		"These little ones ballooned off when that big bird flew by.",
+		"But they're far too young to be off on their own.",
+		{
+			"text": "If you find the others, please bring them back to me!",
+			"new_task": {
+				"id": "baby_spiders",
+				"text": "Return the wolf spider's babies",
+				"counter_total": 40
+			}
+		}
+	],
+	"wolf_none_returned": [
+		"My babies are out there!",
+		"Please help me find them."
+	],
+	"wolf_some_returned": [
+		"Thanks for getting these little ones back to me!",
+		"I'm still looking for the rest of them.",
+		"But together we'll surely bring them all home safely!"
+	],
+	"wolf_all_returned": [
+		"38, 39...",
+		"40! That's all of them!",
+		"If I never see another bird, it'll be too soon!",
+		"Thank you so much for helping me find these little rascals.",
+		{
+			"text": "If you ever need help, you just call, okay?",
+			"script": "script_found_all_babies",
+			"complete_task": "baby_spiders"
+		}
+	],
+	"wolf_all_returned_2": [
+		"Thanks again for helping me find these little rascals.",
+		"If you ever need help, you just call, okay?"
+	],
+	"beetles_before_bridge": [
+		"Hey there little spider!",
+		"You heard about dung?",
+		"Tasty, nutritious, and burns extra hot!",
+		"You want some?",
+		"Well you're in luck! We've got some friends with loads of dung to share!",
+		"Just... uhh... not here...",
+		"Its up the hill a fair way.",
+		{
+			"text": "And, well, there's one small problem with getting up there...",
+			"script": "script_target_female_beetle"
+		},
+		"Oh get to the point, Michael!",
+		"Look, we need to get across these puddles, and I broke my wing a while back.",
+		"No flying means we're in need of a walking based solution.",
+		{
+			"text": "Think you could use your fancy web skills to string us a bridge outa them sticks?",
+			"new_task": {
+				"id": "beetles_bridge",
+				"text": "Help the beetles cross the puddles"
+			},
+			"next_dialogue": "beetles_before_bridge_2"
+		}
+	],
+	"beetles_before_bridge_2": [
+		{
+			"text": "Have you fixed up a bridge for us?",
+			"script": "script_beetles_check_bridge",
+			"yesno": true
+		},
+		"Oh well, you take your time.",
+		"We ain't in any rush."
+	],
+	"beetles_start_bridge": [
+		{
+			"text": "Let's give this a go then!",
+			"script": "script_beetles_start_bridge"
+		}
+	],
+	"beetles_failed_bridge": [
+		"Well, that was a bit rocky for my tastes.",
+		"Cheers for trying though!",
+		{
+			"text": "Let us know if you wanna give it another try.",
+			"next_dialogue": "beetles_before_bridge_2"
+		}
+	],
+	"beetle_wendy_after_bridge": [
+		"Well thank you so much little spider!",
+		"We can head on up now... after a little rest.",
+		"We won't beat you to the top, but you'll see our friends!",
+		"You tell em Wendy and Michael sent you.",
+		{
+			"text": "They'll be able to get you all the dung you need!",
+			"script": "script_beetles_bridge_reward",
+			"complete_task": "beetles_bridge",
+			"affirm_variable": "wendy_sent_you",
+			"next_dialogue": "beetle_wendy_after_bridge_2"
+		}
+	],
+	"beetle_wendy_after_bridge_2": [
+		"We won't beat you to the top, but you'll see our friends!",
+		"You tell em Wendy and Michael sent you."
+	],
+	"beetle_michael_after_bridge": [
+		"Thank you friend!",
+		"You should head up to the top of the hill n' get yourself some dung!",
+		"Can't go wrong with dung!"
+	],
+	"beetles_parents": [
+		"Howdy, spider!",
+		{
+			"skip_if_not": "wendy_sent_you",
+			"text": "Wendy and Mike sent you did they?"
+		},
+		{
+			"text": "You must be here for the bounty of dung!",
+			"script": "script_target_male_beetle"
+		},
+		{
+			"text": "We got some for ya right on over here.",
+			"script": "script_target_female_beetle"
+		},
+		"Only problem is this dung is a little TOO comforting.",
+		{
+			"text": "Our lazy son is simply refusing to leave the ball!",
+			"script": "script_target_dung_ball"
+		},
+		{
+			"text": "It's so hot out there! Why would I want to leave?",
+			"script": "script_target_female_beetle"
+		},
+		{
+			"text": "Little spider, It's all yours if you can convince him to get out and see a bit of the world.",
+			"script": "script_target_male_beetle"
+		},
+		{
+			"text": "Go on... give it a little push!",
+			"next_dialogue": "beetles_parents_2"
+		}
+	],
+	"beetles_parents_2": [
+		"Go on... give it a little push!"
+	],
+	"beetles_parents_3": [
+		"Little spider, you're back!",
+		"We can't thank you enough for helping our son find his feet.",
+		{
+			"text": "We miss him of course, but we're so glad he has good friends like you.",
+			"script": "script_target_male_beetle"
+		},
+		{
+			"text": "Tell him to come visit when he has time, Okay?",
+			"script": "script_target_female_beetle"
+		}
+	],
+	"beetle_teen": [
+		"...",
+		"???",
+		"Did I seriously just get kicked out of home???",
+		"I'll just have to live here now I guess??",
+		"Help yourself to some dung. It's my favourite!",
+		{
+			"text": "Very energy dense!",
+			"next_dialogue": "beetles_teen_2"
+		}
+	],
+	"beetles_teen_2": [
+		"Help yourself to some dung, neighbour!"
+	],
+	"beetle_bark_1": [
+		{
+			"text": "Fresh dung is the best dung!",
+			"script": "script_random_beetle_bark"
+		}
+	],
+	"beetle_bark_2": [
+		{
+			"text": "Pushing a great big ball of dung is one of the best workouts!",
+			"script": "script_random_beetle_bark"
+		}
+	],
+	"beetle_bark_3": [
+		{
+			"text": "Hey there friend!",
+			"script": "script_random_beetle_bark"
+		}
+	],
+	"beetle_greeting_1": [
+		"Hey there friend!",
+		{
+			"text": "Welcome to Dungtown!",
+			"script": "script_random_beetle_bark"
+		}
+	],
+	"redback": [
+		"Heeeyyy! Wassup my dude?",
+		{
+			"text": "You like my super secret chill-out zone?",
+			"yesno": true
+		},
+		"That's awesome, dude.",
+		{
+			"text": "You can hang here like all day if you want!",
+			"script": "script_found_redback",
+			"next_dialogue": "redback_2"
+		}
+	],
+	"redback_2": [
+		"Keep it chill my dude!"
+	],
+	"skatebird_1": [
+		"Heya skater girl!",
+		"It me, skatebirb!",
+		"I been tryin teach all dem ants to skate.",
+		"Dey got de right attitude, but... still working on technique.",
+		{
+			"text": "U wanna show dem how it's done??",
+			"yesno": true,
+			"script": "script_check_skate"
+		},
+		"Heck yes!",
+		{
+			"text": "Clear de park, ants! We about to see some sick moves!",
+			"script": "script_reset_skate_park",
+			"next_dialogue": "skatebird_2"
+		}
+	],
+	"skatebird_2": [
+		"Heya skater girl!",
+		{
+			"text": "U ready to skate??",
+			"yesno": true,
+			"script": "script_check_skate"
+		},
+		{
+			"text": "Sick! Let's get u ur board!",
+			"script": "script_reset_skate_park",
+			"next_dialogue": "skatebird_2"
+		}
+	],
+	"skatebird_nothanks": [
+		{
+			"text": "Okies, u come back whenever u feel like skating!",
+			"next_dialogue": "skatebird_2"
+		}
+	],
+	"skate_bark_1": [
+		{
+			"script": "script_random_skate_bark",
+			"text": "Gnarly Mate!"
+		}
+	],
+	"skate_bark_2": [
+		{
+			"script": "script_random_skate_bark",
+			"text": "That bird is a ripper skater!"
+		}
+	],
+	"skate_bark_3": [
+		"I'm always doing a boneless!",
+		{
+			"script": "script_random_skate_bark",
+			"text": "Get it... ?"
+		}
+	],
+	"skate_bark_4": [
+		{
+			"script": "script_random_skate_bark",
+			"text": "This park is so rad!"
+		}
+	],
+	"skate_bark_5": [
+		"This park is so secret!",
+		{
+			"script": "script_random_skate_bark",
+			"text": "No posers ever find it!"
+		}
+	],
+	"spiderbot_rescue_ant": [
+		"Hey pal!",
+		"You got a minute?",
+		"We were working on a new tunnel here when the roof caved in.",
+		"My Comrades are heading back to get more supplies now,",
+		"but our spider-bot is still stuck under the rubble!",
+		{
+			"text": "Think you could help me hoist him out of there?",
+			"next_dialogue": "spiderbot_rescue_ant_2",
+			"new_task": {
+				"id": "rescue_spiderbot",
+				"text": "Recover the spider-bot"
+			}
+		}
+	],
+	"spiderbot_rescue_ant_2": [
+		"Can you help me hoist the bot out of this rubble?"
+	],
+	"spiderbot_rescued_ant": [
+		"Thanks bud.",
+		"Those old bots are real hard to replace.",
+		{
+			"text": "You're a lifesaver!",
+			"next_dialogue": "spiderbot_rescued_ant_2",
+			"script": "script_get_robot_sticker",
+			"complete_task": "rescue_spiderbot"
+		}
+	],
+	"spiderbot_rescued_ant_2": [
+		"I'm just keeping watch of the worksite while I wait for more supplies."
+	],
+	"spiderbot_wakeup": [
+		"zhoooOOOOM!",
+		{
+			"text": "[GREETINGS STRANGER]",
+			"skip_if": "ants_at_tree"
+		},
+		{
+			"text": "[GREETINGS ENGINEER]",
+			"skip_if_not": "ants_at_tree"
+		},
+		"[YOUR RESCUE IS APPRECIATED]",
+		"[THIS SPIDERBOT HAS BEEN DAMAGED]",
+		{
+			"text": "[PLEASE RETURN TO BASE FOR REPAIRS]",
+			"script": "script_robo_spider_rescued"
+		}
+	],
+	"princess_bee_endgame": [
+		"Little spider!",
+		"How's your boyfriend going?",
+		"A prime opportunity just opened up since we sent that nasty bird away.",
+		"I'm going to build my new hive on the magic island!",
+		"Isn't that exciting??",
+		"Anyway, I'm glad I caught you here. I was just about to head out!",
+		{
+			"skip_if": "crown_awarded",
+			"text": "I'll see you around, buddy."
+		},
+		{
+			"skip_if_not": "crown_awarded",
+			"text": "I'll see you around,  princess spider."
+		},
+		{
+			"text": "Don't go on any big adventures without me!",
+			"script": "script_princess_leaves"
+		}
+	],
+	"moth_endgame": [
+		"Hi buddy! It's so good to see you.",
+		"I hope the two of you are settling back in okay.",
+		"Lovely to have a bit of peace at the old tree again.",
+		{
+			"text": "That was more than enough adventure for my lifetime!",
+			"affirm_variable": "moth_end_done"
+		}
+	],
+	"teen_beetle_endgame": [
+		"Hey neighbour!",
+		"Wasn't that a cool mission?",
+		"Did you see me pulling the balloon?",
+		"I was all BZZZZZ, and you were all ZOOOOM, ZAP!",
+		"It was awesome!",
+		"Thanks for helping me leave the old dung ball.",
+		{
+			"text": "This whole outside world thing is so much more fun than I thought!",
+			"affirm_variable": "teen_beetle_end_done",
+			"next_dialogue": "teen_beetle_endgame_2"
+		}
+	],
+	"teen_beetle_endgame_2": [
+		"Hey neighbour!",
+		"Let me know when the next mission is gonna be.",
+		"I'm gonna be the muscle!"
+	],
+	"carl_vlad_endgame": [
+		{
+			"text": "",
+			"no_text": true,
+			"script": "script_target_vlad"
+		},
+		"Oh hey there!",
+		"I was just debriefing Carl here about our airship trip!",
+		{
+			"text": "She's got some new plans brewing!",
+			"script": "script_target_carl"
+		},
+		"Comrade Vlad has collected a lot of useful data for us.",
+		"If we can better integrate the heated airship technology into the Mech-Ant,",
+		{
+			"text": "we'll be able to deploy ground defenses against the fire ants at a moment's notice!",
+			"script": "script_target_vlad"
+		},
+		"There's still some details to work out. But I think she's onto something with this.",
+		{
+			"text": "We couldn't have done it without you, Comrade!",
+			"script": "script_target_carl"
+		},
+		{
+			"text": "Mhhmm, you've been very helpful, Engineer.",
+			"affirm_variable": "carl_debriefed"
+		},
+		{
+			"text": "I made the right decision with you.",
+			"script": "script_carl_vlad_endgame_dialogue"
+		}
+	],
+	"carl_endgame": [
+		"Good work, Comrade.",
+		"Keep it up."
+	],
+	"vlad_endgame": [
+		"When we hit the skies again I hope I'll have you by my side!"
+	],
+	"mark_endgame": [
+		"Comrade Spider!",
+		"Guard duty's been awfully quiet now that we have a Mech-Ant out on patrol.",
+		"If you see any little fire ants around, you let me know!"
+	],
+	"boyfriend_sticker": [
+		{
+			"text": "",
+			"no_text": true,
+			"script": "script_boyfriend_sticker"
+		}
+	],
+	"netcaster_1": [
+		"Hellos there spider...",
+		"Be veeery veeery quiets",
+		{
+			"text": "Don't scares the fffoods",
+			"next_dialogue": "netcaster_2"
+		}
+	],
+	"netcaster_2": [
+		"Sssshhhhhh",
+		"I's waiting for the foods...",
+		{
+			"text": "To walk into my little trap...",
+			"next_dialogue": "netcaster_3"
+		}
+	],
+	"netcaster_3": [
+		"Noisssy spider...",
+		{
+			"text": "Go away...",
+			"next_dialogue": "netcaster_4"
+		}
+	],
+	"netcaster_4": [
+		"...",
+		"...",
+		"...",
+		"...",
+		{
+			"text": "I's ignoring you...",
+			"next_dialogue": "netcaster_5"
+		}
+	],
+	"netcaster_5": [
+		"Noisssy...",
+		"If I gives you a sssticker...",
+		{
+			"text": "Will you be quiets then?",
+			"yesno": true,
+			"script": "script_netcaster_sticker"
+		}
+	],
+	"netcaster_6": [
+		"Sssshhhhhh",
+		"I gaves you the sssticker...",
+		"You have to be quiets now..."
+	],
+	"netcaster_7": [
+		{
+			"text": "Why do you insist on being annoyings?",
+			"next_dialogue": "netcaster_5"
+		}
+	]
+}
