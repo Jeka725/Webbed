@@ -109,3 +109,25 @@ jobs:
           name: webbed-logcat
           path: build/logcat_full.txt
           if-no-files-found: warn
+
+      - name: Закоммитить лог в репозиторий (чтобы читать без blob-хоста)
+        if: always()
+        run: |
+          set -uo pipefail
+          git config user.email "ci@webbed.local"
+          git config user.name "Webbed CI"
+          mkdir -p build
+          LOGFILE="build/logcat-${GITHUB_RUN_ID}.txt"
+          {
+            echo "=== run ${GITHUB_RUN_ID} / ${GITHUB_SHA} ==="
+            echo "--- pidof ---"
+            adb shell pidof com.company.game 2>&1 || true
+            echo "--- logcat (grep) ---"
+            grep -i -E "yoyo|game.droid|data.win|CODE|AndroidRuntime|FATAL|libc|DEBUG|crash|company.game|Webbed|Exception" build/logcat_full.txt 2>/dev/null | tail -300 || true
+            echo "--- logcat (tail 400) ---"
+            tail -400 build/logcat_full.txt 2>/dev/null || true
+          } > "$LOGFILE"
+          ls -la "$LOGFILE"
+          git add -f "$LOGFILE"
+          git commit -m "ci: лог эмулятора (run ${GITHUB_RUN_ID}) [skip ci]" || echo "нет изменений"
+          git push origin HEAD:refs/heads/arena/a525b610-webbed 2>&1 | tail -3 || echo "push не удался"
