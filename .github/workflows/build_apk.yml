@@ -108,9 +108,12 @@ jobs:
           git config user.email "ci@webbed.local"
           git config user.name "Webbed CI"
           git checkout -- . 2>/dev/null || true
-          git add -f build/utmt-patch.log
-          git commit -m "ci: лог патча data.win (run $GITHUB_RUN_ID) [skip ci]" || echo "нет изменений для commit"
-          git push --quiet origin HEAD:refs/heads/arena/e4d20c09-webbed 2>&1 | tail -3 || echo "push выполнен"
+          LOGFILE="build/patch-log-${GITHUB_RUN_ID}.txt"
+          cp build/utmt-patch.log "$LOGFILE"
+          git add -f "$LOGFILE"
+          git commit -m "ci: лог патча data.win (run $GITHUB_RUN_ID) [skip ci]"
+          git push origin HEAD:refs/heads/arena/e4d20c09-webbed 2>&1 | tail -3
+          echo "LOG_FILE=$LOGFILE"
 
       - name: Разобрать шаблон APK (apktool d)
         run: |
