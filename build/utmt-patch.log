@@ -1,0 +1,66 @@
+Trying to load file: '/home/runner/work/Webbed/Webbed/game_files/data.win'
+[MESSAGE]: Counting objects of chunk GEN8
+[MESSAGE]: Counting objects of chunk OPTN
+[MESSAGE]: Counting objects of chunk LANG
+[MESSAGE]: Counting objects of chunk EXTN
+[MESSAGE]: Counting objects of chunk SOND
+[MESSAGE]: Counting objects of chunk AGRP
+[MESSAGE]: Counting objects of chunk SPRT
+[MESSAGE]: Counting objects of chunk BGND
+[MESSAGE]: Counting objects of chunk PATH
+[MESSAGE]: Counting objects of chunk SCPT
+[MESSAGE]: Counting objects of chunk GLOB
+[MESSAGE]: Counting objects of chunk SHDR
+[MESSAGE]: Counting objects of chunk FONT
+[MESSAGE]: Counting objects of chunk TMLN
+[MESSAGE]: Counting objects of chunk OBJT
+[MESSAGE]: Counting objects of chunk ACRV
+[MESSAGE]: Counting objects of chunk SEQN
+[MESSAGE]: Counting objects of chunk TAGS
+[MESSAGE]: Counting objects of chunk ROOM
+[MESSAGE]: Counting objects of chunk DAFL
+[MESSAGE]: Counting objects of chunk EMBI
+[MESSAGE]: Counting objects of chunk TPAG
+[MESSAGE]: Counting objects of chunk TGIN
+[MESSAGE]: Counting objects of chunk STRG
+[MESSAGE]: Counting objects of chunk TXTR
+[MESSAGE]: Counting objects of chunk AUDO
+[MESSAGE]: Reading chunk GEN8
+[MESSAGE]: Reading chunk OPTN
+[MESSAGE]: Reading chunk LANG
+[MESSAGE]: Reading chunk EXTN
+[MESSAGE]: Reading chunk SOND
+[MESSAGE]: Reading chunk AGRP
+[MESSAGE]: Reading chunk SPRT
+[MESSAGE]: Reading chunk BGND
+[MESSAGE]: Reading chunk PATH
+[MESSAGE]: Reading chunk SCPT
+[MESSAGE]: Reading chunk GLOB
+[MESSAGE]: Reading chunk SHDR
+[MESSAGE]: Reading chunk FONT
+[MESSAGE]: Reading chunk TMLN
+[MESSAGE]: Reading chunk OBJT
+[MESSAGE]: Reading chunk ACRV
+[MESSAGE]: Reading chunk SEQN
+[MESSAGE]: Reading chunk TAGS
+[MESSAGE]: Reading chunk ROOM
+[MESSAGE]: Reading chunk DAFL
+[MESSAGE]: Reading chunk EMBI
+[MESSAGE]: Reading chunk TPAG
+[MESSAGE]: Reading chunk TGIN
+[MESSAGE]: Reading chunk STRG
+[MESSAGE]: Reading chunk TXTR
+[MESSAGE]: Reading chunk AUDO
+[MESSAGE]: Resolving resource IDs...
+Attempting to execute '1/home/runner/work/Webbed/Webbed/tools/patch_gog.csx'...
+System.NullReferenceException: Object reference not set to an instance of an object.
+   at UndertaleModLib.Decompiler.GlobalDecompileContext.BuildGlobalFunctionCache(UndertaleData data) in /home/runner/work/UndertaleModTool/UndertaleModTool/UndertaleModLib/Decompiler/GlobalDecompileContext.cs:line 150
+   at UndertaleModLib.Decompiler.GlobalDecompileContext..ctor(UndertaleData data, IGlobalFunctions globalFunctions) in /home/runner/work/UndertaleModTool/UndertaleModTool/UndertaleModLib/Decompiler/GlobalDecompileContext.cs:line 105
+   at UndertaleModLib.Compiler.CodeImportGroup..ctor(UndertaleData data, GlobalDecompileContext globalContext, IDecompileSettings decompileSettings) in /home/runner/work/UndertaleModTool/UndertaleModTool/UndertaleModLib/Compiler/CodeImportGroup.cs:line 86
+   at Submission#0.<<Initialize>>d__0.MoveNext() in /home/runner/work/Webbed/Webbed/tools/patch_gog.csx:line 5
+--- End of stack trace from previous location ---
+   at Microsoft.CodeAnalysis.Scripting.ScriptExecutionState.RunSubmissionsAsync[TResult](ImmutableArray`1 precedingExecutors, Func`2 currentExecutor, StrongBox`1 exceptionHolderOpt, Func`2 catchExceptionOpt, CancellationToken cancellationToken)
+   at Microsoft.CodeAnalysis.Scripting.Script`1.RunSubmissionsAsync(ScriptExecutionState executionState, ImmutableArray`1 precedingExecutors, Func`2 currentExecutor, Func`2 catchExceptionOpt, CancellationToken cancellationToken)
+   at Microsoft.CodeAnalysis.Scripting.ScriptStateTaskExtensions.GetEvaluationResultAsync[T](Task`1 task)
+   at UndertaleModCli.Program.RunCSharpCode(String code, String scriptFile) in /home/runner/work/UndertaleModTool/UndertaleModTool/UndertaleModCli/Program.cs:line 1212
+Script execution failed: /home/runner/work/Webbed/Webbed/tools/patch_gog.csx
