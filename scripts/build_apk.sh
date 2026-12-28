@@ -36,24 +36,28 @@ sed -i 's/android:versionName="[^"]*"/android:versionName="1.0.0"/g' "$PROJ/Andr
 echo "==> Внедрение game.droid и ассетов"
 mkdir -p "$PROJ/assets"
 
-# Патч data.win: нейтрализовать GOG.gml (требует dotnet + gm-mobiler)
+# Патч data.win: нейтрализовать GOG.gml через UTMT CLI (UndertaleModTool)
 PATCHED_DATA="$WORK/data.win.patched"
 if [ -f "$PATCHED_DATA" ]; then
   echo "==> Используется уже патченный data.win: $PATCHED_DATA"
 else
   echo "==> Патч data.win: замена gog_* функций на заглушки + очистка EXTN"
-  if ! command -v dotnet >/dev/null 2>&1; then
-    echo "ПРЕДУПРЕЖДЕНИЕ: dotnet не найден — пропуск патча (используется оригинал data.win)."
+  UTMT_DIR="$ROOT/tools/utmt"
+  if [ ! -d "$UTMT_DIR" ]; then
+    echo "==> Скачать UTMT CLI (Ubuntu)"
+    mkdir -p "$UTMT_DIR"
+    curl -fsSL -o "$UTMT_DIR/utmt-cli.zip" \
+      "https://github.com/UnderminersTeam/UndertaleModTool/releases/download/0.9.2.0/UTMT_CLI_v0.9.2.0-Ubuntu.zip"
+    unzip -o -q "$UTMT_DIR/utmt-cli.zip" -d "$UTMT_DIR"
+  fi
+  UTMT_BIN="$(find "$UTMT_DIR" -type f -name "UndertaleModCli" | head -1)"
+  [ -z "$UTMT_BIN" ] && UTMT_BIN="$(find "$UTMT_DIR" -type f -executable | grep -v '\.dll$' | head -1)"
+  if [ -z "$UTMT_BIN" ]; then
+    echo "ПРЕДУПРЕЖДЕНИЕ: бинарник UTMT CLI не найден — пропуск патча (используется оригинал data.win)."
     cp game_files/data.win "$PATCHED_DATA"
   else
-    if [ ! -d gm-mobiler ]; then
-      echo "==> Клонируем GameMaker-Mobiler (UndertaleModLib)"
-      git clone --depth 1 https://github.com/znm2500/GameMaker-Mobiler.git gm-mobiler
-    fi
-    dotnet build tools/utmt-runner/UtmtRunner.csproj -c Release -v minimal
-    cp game_files/data.win "$PATCHED_DATA"
-    dotnet run --project tools/utmt-runner/UtmtRunner.csproj -c Release --no-build \
-      -- game_files/data.win tools/patch_gog.csx "$PATCHED_DATA"
+    chmod +x "$UTMT_BIN"
+    "$UTMT_BIN" load game_files/data.win -s tools/patch_gog.csx -o "$PATCHED_DATA" -f
   fi
 fi
 

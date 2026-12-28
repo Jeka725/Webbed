@@ -6,8 +6,8 @@
 # Скачанные временно файлы с Диска (не должны попасть в репозиторий)
 /google_drive/
 
-# Клон GameMaker-Mobiler для патча data.win (собирается в CI/локально)
-/gm-mobiler/
+# Распакованный UTMT CLI (скачивается при патче data.win)
+/tools/utmt/
 
 # Системные/IDE
 .DS_Store
